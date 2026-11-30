@@ -293,10 +293,10 @@
     <vendor>Barkleys</vendor>
     <price>1.99</price>
     <available>true</available>
-    <quantity>20</quantity>
+    <quantity>5</quantity>
     <handle>barkleys-mints-cinnamon-apple-50-gram</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
     <soort>Snoep</soort>
   </product>
   <product>
@@ -306,10 +306,10 @@
     <vendor>Barkleys</vendor>
     <price>1.59</price>
     <available>true</available>
-    <quantity>20</quantity>
+    <quantity>10</quantity>
     <handle>barkleys-mints-cinnamon-sugarfree-15-gram</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
     <soort>Snoep</soort>
   </product>
   <product>
@@ -716,6 +716,19 @@
     <soort>Thee</soort>
   </product>
   <product>
+    <sku>HP-661341</sku>
+    <barcode>4012824401013</barcode>
+    <title>Adem vrij bio - 17 Zakjes</title>
+    <vendor>Yogi Tea</vendor>
+    <price>3.99</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>yogi-tea-adem-vrij-bio-17-zakjes</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort>Thee</soort>
+  </product>
+  <product>
     <sku>HP-281698</sku>
     <barcode>4012824405981</barcode>
     <title>Ashwagandha balance bio - 17 Zakjes</title>
@@ -774,10 +787,10 @@
     <vendor>Yogi Tea</vendor>
     <price>3.99</price>
     <available>true</available>
-    <quantity>20</quantity>
+    <quantity>10</quantity>
     <handle>yogi-tea-berry-vanilla-bio-17-zakjes</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -791,19 +804,6 @@
     <handle>yogi-tea-black-chai-bio-17-zakjes</handle>
     <tags>vat-low</tags>
     <beschikbaarheid>beperkte voorraad</beschikbaarheid>
-    <soort>Thee</soort>
-  </product>
-  <product>
-    <sku>HP-661341</sku>
-    <barcode>4012824401013</barcode>
-    <title>Breathe deep bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <price>3.99</price>
-    <available>true</available>
-    <quantity>20</quantity>
-    <handle>yogi-tea-breathe-deep-bio-17-zakjes</handle>
-    <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -965,12 +965,12 @@
   <product>
     <sku>HP-661347</sku>
     <barcode>4012824401525</barcode>
-    <title>Echinacea bio - 17 Zakjes</title>
+    <title>Echinacea Immune bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
     <price>3.99</price>
     <available>true</available>
     <quantity>20</quantity>
-    <handle>yogi-tea-echinacea-bio-17-zakjes</handle>
+    <handle>yogi-tea-echinacea-immune-bio-17-zakjes</handle>
     <tags>vat-low</tags>
     <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
     <soort>Thee</soort>
@@ -1038,19 +1038,6 @@
     <handle>yogi-tea-ginger-orange-vanilla-bio-17-zakjes</handle>
     <tags>vat-low</tags>
     <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
-    <soort>Thee</soort>
-  </product>
-  <product>
-    <sku>HP-661345</sku>
-    <barcode>4012824401440</barcode>
-    <title>Ginkgo bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <price>3.99</price>
-    <available>true</available>
-    <quantity>10</quantity>
-    <handle>yogi-tea-ginkgo-bio-17-zakjes</handle>
-    <tags>vat-low</tags>
-    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -1171,6 +1158,19 @@
     <soort>Thee</soort>
   </product>
   <product>
+    <sku>HP-661345</sku>
+    <barcode>4012824401440</barcode>
+    <title>Heldere geest bio - 17 Zakjes</title>
+    <vendor>Yogi Tea</vendor>
+    <price>3.99</price>
+    <available>true</available>
+    <quantity>10</quantity>
+    <handle>yogi-tea-heldere-geest-bio-17-zakjes</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
+    <soort>Thee</soort>
+  </product>
+  <product>
     <sku>HP-661325</sku>
     <barcode>4012824400078</barcode>
     <title>Himalaya bio - 17 Zakjes</title>
@@ -1203,10 +1203,10 @@
     <vendor>Yogi Tea</vendor>
     <price>3.99</price>
     <available>true</available>
-    <quantity>20</quantity>
+    <quantity>10</quantity>
     <handle>yogi-tea-inner-harmony-bio-17-zakjes</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -1472,12 +1472,12 @@
   <product>
     <sku>HP-962905</sku>
     <barcode>4012824405509</barcode>
-    <title>Soul balm bio - 17 Zakjes</title>
+    <title>Rustgevend bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
     <price>3.99</price>
     <available>true</available>
     <quantity>20</quantity>
-    <handle>yogi-tea-soul-balm-bio-17-zakjes</handle>
+    <handle>yogi-tea-rustgevend-bio-17-zakjes</handle>
     <tags>vat-low</tags>
     <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
     <soort>Thee</soort>
@@ -1593,10 +1593,10 @@
     <vendor>Yogi Tea</vendor>
     <price>11.99</price>
     <available>true</available>
-    <quantity>5</quantity>
+    <quantity>2</quantity>
     <handle>yogi-tea-yogi-christmas-calendar-bio-2026-46-1-gram</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
+    <beschikbaarheid>beperkte voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -1658,10 +1658,10 @@
     <vendor>Piramide</vendor>
     <price>3.59</price>
     <available>true</available>
-    <quantity>20</quantity>
+    <quantity>10</quantity>
     <handle>piramide-blaas-en-nierkruiden-thee-bio-20-zakjes</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -1839,11 +1839,11 @@
     <title>Gember citroen bio - 80 gram</title>
     <vendor>Piramide</vendor>
     <price>5.29</price>
-    <available>false</available>
-    <quantity>0</quantity>
+    <available>true</available>
+    <quantity>2</quantity>
     <handle>piramide-gember-citroen-bio-80-gram</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>geen voorraad</beschikbaarheid>
+    <beschikbaarheid>beperkte voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -2295,10 +2295,10 @@
     <vendor>Piramide</vendor>
     <price>3.19</price>
     <available>true</available>
-    <quantity>5</quantity>
+    <quantity>2</quantity>
     <handle>piramide-vosjes-thee-eko-bio-20-zakjes</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
+    <beschikbaarheid>beperkte voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -2321,10 +2321,10 @@
     <vendor>Piramide</vendor>
     <price>3.59</price>
     <available>true</available>
-    <quantity>10</quantity>
+    <quantity>5</quantity>
     <handle>piramide-weerstand-thee-eko-bio-20-zakjes</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -2412,10 +2412,10 @@
     <vendor>Nutribites</vendor>
     <price>47.00</price>
     <available>true</available>
-    <quantity>20</quantity>
+    <quantity>5</quantity>
     <handle>nutribites-green-juice-300-gr</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
     <soort/>
   </product>
   <product>
