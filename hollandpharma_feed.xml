@@ -2503,10 +2503,10 @@
     <vendor>Nutribites</vendor>
     <price>24.00</price>
     <available>true</available>
-    <quantity>20</quantity>
+    <quantity>10</quantity>
     <handle>nutribites-vitamine-b-complex-60-capsules</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
     <soort/>
   </product>
   <product>
