@@ -582,7 +582,7 @@
     <quantity>0</quantity>
     <handle>pukka-original-chai-bio-20-zakjes</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>geen voorraad</beschikbaarheid>
+    <beschikbaarheid>zeer beperkte voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
@@ -791,19 +791,6 @@
     <handle>yogi-tea-berry-vanilla-bio-17-zakjes</handle>
     <tags>vat-low</tags>
     <beschikbaarheid>beperkte voorraad</beschikbaarheid>
-    <soort>Thee</soort>
-  </product>
-  <product>
-    <sku>HP-717346</sku>
-    <barcode>4012824400627</barcode>
-    <title>Black chai bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <price>3.99</price>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>yogi-tea-black-chai-bio-17-zakjes</handle>
-    <tags>vat-low</tags>
-    <beschikbaarheid>geen voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
