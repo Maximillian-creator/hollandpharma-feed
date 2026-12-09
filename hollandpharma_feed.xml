@@ -1704,19 +1704,6 @@
     <soort>Thee</soort>
   </product>
   <product>
-    <sku>HP-288233</sku>
-    <barcode>8711812412944</barcode>
-    <title>Comfort warmth bio - 20 Zakjes</title>
-    <vendor>Piramide</vendor>
-    <price>3.89</price>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>piramide-comfort-warmth-bio-20-zakjes</handle>
-    <tags>vat-low</tags>
-    <beschikbaarheid>geen voorraad</beschikbaarheid>
-    <soort>Thee</soort>
-  </product>
-  <product>
     <sku>HP-909618</sku>
     <barcode>8711812419837</barcode>
     <title>Detox thee eko bio - 20 Zakjes</title>
@@ -2090,7 +2077,7 @@
     <quantity>0</quantity>
     <handle>piramide-pluk-de-dag-mix-thee-bio-20-zakjes</handle>
     <tags>vat-low</tags>
-    <beschikbaarheid>geen voorraad</beschikbaarheid>
+    <beschikbaarheid>zeer beperkte voorraad</beschikbaarheid>
     <soort>Thee</soort>
   </product>
   <product>
