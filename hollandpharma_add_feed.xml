@@ -559,6 +559,61 @@ Ten minste 43% cacao.</ingredienten>
     <image>https://klant.hollandpharma.nl/photos/227610/photo.jpg</image>
   </product>
   <product>
+    <handle>barkleys-liquorice-pellets-salmiak-20-gram</handle>
+    <title>Liquorice pellets salmiak - 20 gram</title>
+    <vendor>Barkleys</vendor>
+    <brand>Barkleys</brand>
+    <product_type>Snoepgoed suikervrij</product_type>
+    <tags>drempelvuller, hollandpharma, snoepgoed suikervrij, vat-low</tags>
+    <published>false</published>
+    <btw>L (9%)</btw>
+    <description>&lt;p&gt;Barkleys Liquorice pellets salmiak, 20 gram.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Suiker, salmiak, zoethoutwortelextract, gemodificeerd maiszetmeel, antiklontermiddel (E553b), glucosestroop, kleurstof (E153), glansmiddel (E904, E903, E901), natuurlijk aroma, verdikkingsmiddel (E414).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Koel en droog bewaren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; JNTC Trompenburg BV&lt;/p&gt;</description>
+    <ingredienten>Suiker, salmiak, zoethoutwortelextract, gemodificeerd maiszetmeel, antiklontermiddel (E553b), glucosestroop, kleurstof (E153), glansmiddel (E904, E903, E901), natuurlijk aroma, verdikkingsmiddel (E414).</ingredienten>
+    <bewaren>Koel en droog bewaren.</bewaren>
+    <waarschuwingen>Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
+    <soort>Snoep</soort>
+    <sku>HP-227613</sku>
+    <barcode>8717438744414</barcode>
+    <price>1.52</price>
+    <compare_at_price/>
+    <available>true</available>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <image>https://klant.hollandpharma.nl/photos/227613/photo.jpg</image>
+  </product>
+  <product>
+    <handle>barkleys-mints-cinnamon-apple-50-gram</handle>
+    <title>Mints cinnamon &amp; apple - 50 gram</title>
+    <vendor>Barkleys</vendor>
+    <brand>Barkleys</brand>
+    <product_type>Snoepgoed</product_type>
+    <tags>drempelvuller, hollandpharma, snoepgoed, vat-low</tags>
+    <published>false</published>
+    <btw>L (9%)</btw>
+    <description>&lt;p&gt;Barkleys Mints cinnamon &amp;amp; apple, 50 gram.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Suiker, stabilisator: E420, maltodextrine, aroma&amp;#x27;s, kaneel, zuurteregelaar: E330, antiklontermiddel: E470b.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Voedingswaarde per 100g&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Energie: 1627 kJ / 384 kcal&lt;/li&gt;&lt;li&gt;Vetten: 0,9 g&lt;/li&gt;&lt;li&gt;- waarvan verzadigde vetzuren: 0,9 g&lt;/li&gt;&lt;li&gt;Koolhydraten: 97 g&lt;/li&gt;&lt;li&gt;- waarvan suikers: 85 g&lt;/li&gt;&lt;li&gt;Eiwitten: &amp;lt;0,5 g&lt;/li&gt;&lt;li&gt;Zout: &amp;lt;0,01 g&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Mints cinnamon &amp;amp; apple zijn bedoeld voor directe consumptie. Geschikt als verfrissend tussendoortje of na de maaltijd.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en koel bewaren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; JNTC Trompenburg BV&lt;/p&gt;</description>
+    <ingredienten>Suiker, stabilisator: E420, maltodextrine, aroma's, kaneel, zuurteregelaar: E330, antiklontermiddel: E470b.</ingredienten>
+    <bewaren>Droog en koel bewaren.</bewaren>
+    <waarschuwingen>Mints cinnamon &amp; apple zijn bedoeld voor directe consumptie. Geschikt als verfrissend tussendoortje of na de maaltijd.</waarschuwingen>
+    <soort>Snoep</soort>
+    <sku>HP-290645</sku>
+    <barcode>8717438743349</barcode>
+    <price>1.99</price>
+    <compare_at_price/>
+    <available>true</available>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <image>https://klant.hollandpharma.nl/photos/290645/photo.jpg</image>
+  </product>
+  <product>
     <handle>barkleys-mints-cinnamon-sugarfree-15-gram</handle>
     <title>Mints cinnamon sugarfree - 15 gram</title>
     <vendor>Barkleys</vendor>
@@ -1303,6 +1358,33 @@ Afrikaanse kamillebloem (70%), Egyptische kamillebloem (20%) Europese kamilleblo
     <image>https://klant.hollandpharma.nl/photos/906398/photo.jpg</image>
   </product>
   <product>
+    <handle>pukka-wild-apple-cinnamon-bio-20-zakjes</handle>
+    <title>Wild apple &amp; cinnamon bio - 20 Zakjes</title>
+    <vendor>Pukka</vendor>
+    <brand>Pukka</brand>
+    <product_type>Koffie/Thee</product_type>
+    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
+    <published>false</published>
+    <btw>L (9%)</btw>
+    <description>&lt;p&gt;Pukka Wild apple &amp;amp; cinnamon bio, 20 zakjes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Kaneelbast (28%), zoethoutwortel, gemberwortel (14%), sinaasappelschil, kamillebloem, wilde appel (6%), kardemompeul, sinaasappel essentiële olie aroma, kruidnagel. 100% gecertificeerd biologisch&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Breng deze bijzondere kruiden tot leven door ze tot 5 minuten in vers gekookt water te laten trekken.Bevat zoethout mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en donker bewaren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; Frenchtop NaturalCare Products&lt;/p&gt;</description>
+    <ingredienten>Kaneelbast (28%), zoethoutwortel, gemberwortel (14%), sinaasappelschil, kamillebloem, wilde appel (6%), kardemompeul, sinaasappel essentiële olie aroma, kruidnagel. 100% gecertificeerd biologisch</ingredienten>
+    <bewaren>Droog en donker bewaren.</bewaren>
+    <waarschuwingen>Breng deze bijzondere kruiden tot leven door ze tot 5 minuten in vers gekookt water te laten trekken.Bevat zoethout mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
+    <soort>Thee</soort>
+    <sku>HP-904855</sku>
+    <barcode>5060229013866</barcode>
+    <price>5.79</price>
+    <compare_at_price/>
+    <available>true</available>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <image>https://klant.hollandpharma.nl/photos/904855/photo.jpg</image>
+  </product>
+  <product>
     <handle>yogi-tea-ashwagandha-balance-bio-17-zakjes</handle>
     <title>Ashwagandha balance bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
@@ -1361,35 +1443,6 @@ Afrikaanse kamillebloem (70%), Egyptische kamillebloem (20%) Europese kamilleblo
     <image>https://klant.hollandpharma.nl/photos/661340/photo.jpg</image>
   </product>
   <product>
-    <handle>yogi-tea-bedtime-rooibos-vanille-bio-17-zakjes</handle>
-    <title>Bedtime rooibos vanille bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Bedtime rooibos vanille bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Rooibos* (34%), kamillebloesem* (33%), cacaoschil* (10%), zoethout*, vanille extract* (3%), kaneel*, kardemom*, citroenmelisse extract*, nootmuskaat*, gember*, kruidnagel*, zwarte peper*.
-*gecontroleerde biologische teelt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5 minuten trekken.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Rooibos* (34%), kamillebloesem* (33%), cacaoschil* (10%), zoethout*, vanille extract* (3%), kaneel*, kardemom*, citroenmelisse extract*, nootmuskaat*, gember*, kruidnagel*, zwarte peper*.
-*gecontroleerde biologische teelt</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5 minuten trekken.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-889592</sku>
-    <barcode>4012824402232</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/889592/photo.jpg</image>
-  </product>
-  <product>
     <handle>yogi-tea-belly-comfort-bio-17-zakjes</handle>
     <title>Belly comfort bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
@@ -1417,64 +1470,6 @@ Afrikaanse kamillebloem (70%), Egyptische kamillebloem (20%) Europese kamilleblo
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <image>https://klant.hollandpharma.nl/photos/287849/photo.jpg</image>
-  </product>
-  <product>
-    <handle>yogi-tea-berry-vanilla-bio-17-zakjes</handle>
-    <title>Berry vanilla bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Berry vanilla bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Hibiscus*, appel*, zoethout*, rozenbottel*, kaneel*, aroniabessen* 4%, sinaasappelschil*, gember*, gewone vlierbloesem* 2%, biet*, vanilleextract* 1,5%, aardbeien* 1,4%, cranberries* 1%, vlierbessen* 1%, jeneverbessen* 1%, sinaasappelolie*, vanillebonen* (0,5%)
-*biologisch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5 minuten trekken, of langer voor een sterkere smaak. Voeg naar smaak melk of melkvervanger en zoetstof toe.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatrig gebruik te vermijden.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Hibiscus*, appel*, zoethout*, rozenbottel*, kaneel*, aroniabessen* 4%, sinaasappelschil*, gember*, gewone vlierbloesem* 2%, biet*, vanilleextract* 1,5%, aardbeien* 1,4%, cranberries* 1%, vlierbessen* 1%, jeneverbessen* 1%, sinaasappelolie*, vanillebonen* (0,5%)
-*biologisch</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5 minuten trekken, of langer voor een sterkere smaak. Voeg naar smaak melk of melkvervanger en zoetstof toe.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatrig gebruik te vermijden.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-285245</sku>
-    <barcode>4012824406292</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/285245/photo.jpg</image>
-  </product>
-  <product>
-    <handle>yogi-tea-bright-mood-bio-17-zakjes</handle>
-    <title>Bright mood bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Bright mood bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Kaneel* (17%), gember*, venkel*, zoethout*, anijs*, kardemom*, sinaasappelschil* (3%), hop* (3%), basilicum*, sinaasappelolie*, zwarte peper*, lavendelbloesem*, fenegriek*, duizendblad*, kruidnagel*, kaneel olie*.
-*gecontroleerde biologische teelt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5-6 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Kaneel* (17%), gember*, venkel*, zoethout*, anijs*, kardemom*, sinaasappelschil* (3%), hop* (3%), basilicum*, sinaasappelolie*, zwarte peper*, lavendelbloesem*, fenegriek*, duizendblad*, kruidnagel*, kaneel olie*.
-*gecontroleerde biologische teelt</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5-6 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-745212</sku>
-    <barcode>4012824401471</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/745212/photo.jpg</image>
   </product>
   <product>
     <handle>yogi-tea-calming-bio-17-zakjes</handle>
@@ -1535,35 +1530,6 @@ Afrikaanse kamillebloem (70%), Egyptische kamillebloem (20%) Europese kamilleblo
     <image>https://klant.hollandpharma.nl/photos/661329/photo.jpg</image>
   </product>
   <product>
-    <handle>yogi-tea-choco-chai-los-bio-90-gram</handle>
-    <title>Choco chai (los) bio - 90 gram</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Choco chai (los) bio, 90 gram.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Cacaoschalen* 53%, kaneel*, kardemom*, gember*, geroosterde cichorei*, kruidnagel*, zwarte peper*
-*biologisch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Voeg 2 theelepels (2,6g) toe aan een liter gekookt water en laat dit 10-15 min. doorkoken. Voeg warme melk en een zoetmiddel naar smaak toe.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Cacaoschalen* 53%, kaneel*, kardemom*, gember*, geroosterde cichorei*, kruidnagel*, zwarte peper*
-*biologisch</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Voeg 2 theelepels (2,6g) toe aan een liter gekookt water en laat dit 10-15 min. doorkoken. Voeg warme melk en een zoetmiddel naar smaak toe.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-826517</sku>
-    <barcode>4012824529359</barcode>
-    <price>4.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/826517/photo.jpg</image>
-  </product>
-  <product>
     <handle>yogi-tea-christmas-tea-builtje-bio-17-zakjes</handle>
     <title>Christmas tea builtje bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
@@ -1620,35 +1586,6 @@ Afrikaanse kamillebloem (70%), Egyptische kamillebloem (20%) Europese kamilleblo
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <image>https://klant.hollandpharma.nl/photos/661320/photo.jpg</image>
-  </product>
-  <product>
-    <handle>yogi-tea-curcuma-orange-bio-17-zakjes</handle>
-    <title>Curcuma orange bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Curcuma orange bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Kurkuma* (50%), zoethout*, kaneel*, sinaasappelschil* (9%), appel*, gember*, zwarte peper*, kardemom*, sinaasappelolie* (1%), cacaoschil*, vanillebonen* (1%), witte hibiscus*, venkel*, foelie*, kruidnagel*.
-*gecontroleerd biologische teelt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 7-9 minuten trekken, of langer voor een sterkere smaak. Voeg naar smaak melk of melkvervanger en zoetstof toe.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Kurkuma* (50%), zoethout*, kaneel*, sinaasappelschil* (9%), appel*, gember*, zwarte peper*, kardemom*, sinaasappelolie* (1%), cacaoschil*, vanillebonen* (1%), witte hibiscus*, venkel*, foelie*, kruidnagel*.
-*gecontroleerd biologische teelt</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 7-9 minuten trekken, of langer voor een sterkere smaak. Voeg naar smaak melk of melkvervanger en zoetstof toe.Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-959660</sku>
-    <barcode>4012824404496</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/959660/photo.jpg</image>
   </product>
   <product>
     <handle>yogi-tea-detox-bio-17-zakjes</handle>
@@ -1709,45 +1646,6 @@ Afrikaanse kamillebloem (70%), Egyptische kamillebloem (20%) Europese kamilleblo
     <image>https://klant.hollandpharma.nl/photos/826175/photo.jpg</image>
   </product>
   <product>
-    <handle>yogi-tea-finest-selection-6-x-3-stuks-bio-18-zakjes</handle>
-    <title>Finest selection 6 x 3 stuks bio - 18 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Finest selection 6 x 3 stuks bio, 18 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Classic – Ayurvedische specerijenthee: Kaneel* (52%), kardemom* (16%), gember* (15%), kruidnagel*, zwarte peper*, kaneelolie*.
-Ginger Lemon – Ayurvedische kruiden-, specerijen- en vruchtenthee: Gember* (43%), zoethout*, citroengras*, zwarte peper* (5%), citroenschil* (4%), pepermunt* (4%), citroenolie* (3%), hibiscus*, gedroogd citroensap* (2%).
-Curcuma Chai – Ayurvedische kurkuma, kruiden- en specerijenthee: Kurkuma* (55%), kaneel* (14%), zoethout*, gember* (7%), kardemom* (3%), zwarte peper*, appel*, venkel*, foelie*, cacaoschil*, kruidnagel*.
-Women’s Balance – Ayurvedische kruiden- en specerijenthee: Frambozenblad* (35%), zoethout*, citroenverbena* (13%), kaneel* (12%), citroenmelisse*, gember*, tijm*, lavendelbloesem*, oregano*, kardemom*, zwarte peper*, kruidnagel*.
-Detox – Ayurvedische kruiden- en specerijenthee: Zoethout* (26%), kaneel* (17%), kliswortel*, gember* (10%), paardenbloem* (7%), venkel* (4%), anijs* (3%), jeneverbessen*, koriander*, kardemom*, zwarte peper*, peterselie*, salie*, kruidnagel*, kurkuma*.
-Bedtime – Ayurvedische kruiden- en specerijenthee: Venkel* (31%), kamillebloesem* (17%), pepermunt* (13%), kardemom*, citroenmelisse*, citroengras*, valeriaanwortel* (6%), salie* (5%), lavendelbloesem* (3,5%), nootmuskaat*.
-*gecontroleerd biologisch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5-6 minuten trekken, of langer voor een sterkere smaak.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Classic – Ayurvedische specerijenthee: Kaneel* (52%), kardemom* (16%), gember* (15%), kruidnagel*, zwarte peper*, kaneelolie*.
-Ginger Lemon – Ayurvedische kruiden-, specerijen- en vruchtenthee: Gember* (43%), zoethout*, citroengras*, zwarte peper* (5%), citroenschil* (4%), pepermunt* (4%), citroenolie* (3%), hibiscus*, gedroogd citroensap* (2%).
-Curcuma Chai – Ayurvedische kurkuma, kruiden- en specerijenthee: Kurkuma* (55%), kaneel* (14%), zoethout*, gember* (7%), kardemom* (3%), zwarte peper*, appel*, venkel*, foelie*, cacaoschil*, kruidnagel*.
-Women’s Balance – Ayurvedische kruiden- en specerijenthee: Frambozenblad* (35%), zoethout*, citroenverbena* (13%), kaneel* (12%), citroenmelisse*, gember*, tijm*, lavendelbloesem*, oregano*, kardemom*, zwarte peper*, kruidnagel*.
-Detox – Ayurvedische kruiden- en specerijenthee: Zoethout* (26%), kaneel* (17%), kliswortel*, gember* (10%), paardenbloem* (7%), venkel* (4%), anijs* (3%), jeneverbessen*, koriander*, kardemom*, zwarte peper*, peterselie*, salie*, kruidnagel*, kurkuma*.
-Bedtime – Ayurvedische kruiden- en specerijenthee: Venkel* (31%), kamillebloesem* (17%), pepermunt* (13%), kardemom*, citroenmelisse*, citroengras*, valeriaanwortel* (6%), salie* (5%), lavendelbloesem* (3,5%), nootmuskaat*.
-*gecontroleerd biologisch</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5-6 minuten trekken, of langer voor een sterkere smaak.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-844989</sku>
-    <barcode>4012824404373</barcode>
-    <price>4.49</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/844989/photo.jpg</image>
-  </product>
-  <product>
     <handle>yogi-tea-forever-young-bio-17-zakjes</handle>
     <title>Forever young bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
@@ -1777,37 +1675,6 @@ Bedtime – Ayurvedische kruiden- en specerijenthee: Venkel* (31%), kamillebloes
     <image>https://klant.hollandpharma.nl/photos/661337/photo.jpg</image>
   </product>
   <product>
-    <handle>yogi-tea-ginger-bio-17-zk</handle>
-    <title>Ginger bio - 17 zk</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Ginger bio, 17 zk.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Gember* 62%, citroengras*, zoethout*, pepermunt*, zwarte peper* 1%.
-*gecontroleerd biologische teelt.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5-7 minuten trekken, of langer voor een sterkere smaak.
-Bevat zoethout - mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.
-Droog en afgesloten bewaren.&lt;/p&gt;</description>
-    <ingredienten>Gember* 62%, citroengras*, zoethout*, pepermunt*, zwarte peper* 1%.
-*gecontroleerd biologische teelt.</ingredienten>
-    <bewaren/>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5-7 minuten trekken, of langer voor een sterkere smaak.
-Bevat zoethout - mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.
-Droog en afgesloten bewaren.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-826174</sku>
-    <barcode>4012824401792</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/826174/photo.jpg</image>
-  </product>
-  <product>
     <handle>yogi-tea-ginger-lemon-munt-bio-17-zakjes</handle>
     <title>Ginger lemon munt bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
@@ -1835,35 +1702,6 @@ Droog en afgesloten bewaren.</waarschuwingen>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <image>https://klant.hollandpharma.nl/photos/661333/photo.jpg</image>
-  </product>
-  <product>
-    <handle>yogi-tea-ginger-orange-vanilla-bio-17-zakjes</handle>
-    <title>Ginger orange vanilla bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Ginger orange vanilla bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Gember* 41%, zoethout*, citroengras*, sinaasappelschil* 4%, zwarte peper*, vanilleextract* 3%, sinaasappel olie* 3%, pepermunt*, anijs*
-*gecontroleerd biologische teelt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5-7 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout - mensen met hoge bloeddruk dienen overmatig gebruik te vermijden&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Gember* 41%, zoethout*, citroengras*, sinaasappelschil* 4%, zwarte peper*, vanilleextract* 3%, sinaasappel olie* 3%, pepermunt*, anijs*
-*gecontroleerd biologische teelt</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5-7 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout - mensen met hoge bloeddruk dienen overmatig gebruik te vermijden</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-826173</sku>
-    <barcode>4012824401747</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/826173/photo.jpg</image>
   </product>
   <product>
     <handle>yogi-tea-green-chai-bio-17-zakjes</handle>
@@ -2128,35 +1966,6 @@ Droog en afgesloten bewaren.</waarschuwingen>
     <image>https://klant.hollandpharma.nl/photos/835881/photo.jpg</image>
   </product>
   <product>
-    <handle>yogi-tea-inner-harmony-bio-17-zakjes</handle>
-    <title>Inner harmony bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Inner harmony bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Citroenmelisse* (46%), Rooibos*(15%), Zoethout*, Kaneel* (6%), Cacaoschil*, Basilicum*, Pepermunt*, Kamillebloesem*, Rozemarijn*, Zwarte peper*, Venkel*, Lavendelblosem*.
-*= gecontroleerd biologische teelt.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Doe het theezakje in een kopje met kokend heet water, even laten trekken en op smaak brengen met melk of suiker. Bevat zoethout - mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Citroenmelisse* (46%), Rooibos*(15%), Zoethout*, Kaneel* (6%), Cacaoschil*, Basilicum*, Pepermunt*, Kamillebloesem*, Rozemarijn*, Zwarte peper*, Venkel*, Lavendelblosem*.
-*= gecontroleerd biologische teelt.</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Doe het theezakje in een kopje met kokend heet water, even laten trekken en op smaak brengen met melk of suiker. Bevat zoethout - mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-956477</sku>
-    <barcode>4012824403765</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/956477/photo.jpg</image>
-  </product>
-  <product>
     <handle>yogi-tea-licorice-egyptian-bio-17-zakjes</handle>
     <title>Licorice Egyptian bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
@@ -2184,35 +1993,6 @@ Droog en afgesloten bewaren.</waarschuwingen>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <image>https://klant.hollandpharma.nl/photos/661331/photo.jpg</image>
-  </product>
-  <product>
-    <handle>yogi-tea-licorice-mint-bio-17-zakjes</handle>
-    <title>Licorice mint bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Licorice mint bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Pepermunt* (43%), zoethout* (34%), kaneel*, kardemom* (4%), gember*, kruidnagel*, zwarte peper*, kaneelolie*, kardemomolie*, gemberolie*.
-*gecontroleerde biologische teelt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5-7 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout - mensen met hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Pepermunt* (43%), zoethout* (34%), kaneel*, kardemom* (4%), gember*, kruidnagel*, zwarte peper*, kaneelolie*, kardemomolie*, gemberolie*.
-*gecontroleerde biologische teelt</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5-7 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout - mensen met hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-826172</sku>
-    <barcode>4012824400313</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/826172/photo.jpg</image>
   </product>
   <product>
     <handle>yogi-tea-lime-mint-bio-17-zakjes</handle>
@@ -2589,35 +2369,6 @@ Kurkuma* (50%), zoethout*, kaneel*, sinaasappelschil* (9%), appel*, gember*, zwa
     <image>https://klant.hollandpharma.nl/photos/871302/photo.jpg</image>
   </product>
   <product>
-    <handle>yogi-tea-stomach-ease-bio-17-zakjes</handle>
-    <title>Stomach ease bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Stomach ease bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Kardemom* 17%, venkel* 17%, koriander*, GERSTEMOUT*, zoethout* 13%, pepermunt* 9%, gember* 6%, kaneel*, zwarte peper*, kruidnagel*
-*gecontroleerd biologische teelt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Schenk 250 ml kokend water op het theezakje en laat 5-6 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout - mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Kardemom* 17%, venkel* 17%, koriander*, GERSTEMOUT*, zoethout* 13%, pepermunt* 9%, gember* 6%, kaneel*, zwarte peper*, kruidnagel*
-*gecontroleerd biologische teelt</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Schenk 250 ml kokend water op het theezakje en laat 5-6 minuten trekken, of langer voor een sterkere smaak.Bevat zoethout - mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-661334</sku>
-    <barcode>4012824401051</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/661334/photo.jpg</image>
-  </product>
-  <product>
     <handle>yogi-tea-sweet-chili-bio-17-zakjes</handle>
     <title>Sweet chili bio - 17 Zakjes</title>
     <vendor>Yogi Tea</vendor>
@@ -2674,64 +2425,6 @@ Kurkuma* (50%), zoethout*, kaneel*, sinaasappelschil* (9%), appel*, gember*, zwa
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <image>https://klant.hollandpharma.nl/photos/287848/photo.jpg</image>
-  </product>
-  <product>
-    <handle>yogi-tea-tulsi-relax-thee-bio-17-zakjes</handle>
-    <title>Tulsi relax thee bio - 17 Zakjes</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Tulsi relax thee bio, 17 zakjes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Tulsi* 45%, Basilicum*, Zoethout* 12%, Gember*, Citroengras*, Sinaasappelschil* 5%, Kaneel*, Citroenschil*, Sinaasappelolie*, Limoen*, Zwarte peper*, Kardemom*, Kruidnagel*, Dragon*
-*gecontroleerd biologisch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog, afgesloten en bij kamertemperatuur bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Tulsi* 45%, Basilicum*, Zoethout* 12%, Gember*, Citroengras*, Sinaasappelschil* 5%, Kaneel*, Citroenschil*, Sinaasappelolie*, Limoen*, Zwarte peper*, Kardemom*, Kruidnagel*, Dragon*
-*gecontroleerd biologisch</ingredienten>
-    <bewaren>Droog, afgesloten en bij kamertemperatuur bewaren.</bewaren>
-    <waarschuwingen>Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-962904</sku>
-    <barcode>4012824405592</barcode>
-    <price>3.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/962904/photo.jpg</image>
-  </product>
-  <product>
-    <handle>yogi-tea-turmeric-chai-bio-90-gram</handle>
-    <title>Turmeric chai bio - 90 gram</title>
-    <vendor>Yogi Tea</vendor>
-    <brand>Yogi Tea</brand>
-    <product_type>Koffie/Thee</product_type>
-    <tags>drempelvuller, hollandpharma, koffie/thee, vat-low</tags>
-    <published>false</published>
-    <btw>L (9%)</btw>
-    <description>&lt;p&gt;Yogi Tea Turmeric chai bio, 90 gram.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt; Kurkuma* (56%), kaneel* (15%), zoethout*, gember* (7%), zwarte peper*, kardemom*, anijs*, kruidnagel*.
-*gecontroleerd biologisch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gebruik:&lt;/strong&gt; Voeg 3,5 gram thee toe aan 1 liter kokend water.Laat 15-20 minuten koken.Giet de thee door een theezeef.Geniet!Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Droog en afgesloten bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In de handel gebracht door:&lt;/strong&gt; YogiTea GmbH&lt;/p&gt;</description>
-    <ingredienten>Kurkuma* (56%), kaneel* (15%), zoethout*, gember* (7%), zwarte peper*, kardemom*, anijs*, kruidnagel*.
-*gecontroleerd biologisch</ingredienten>
-    <bewaren>Droog en afgesloten bewaren.</bewaren>
-    <waarschuwingen>Voeg 3,5 gram thee toe aan 1 liter kokend water.Laat 15-20 minuten koken.Giet de thee door een theezeef.Geniet!Bevat zoethout: mensen met een hoge bloeddruk dienen overmatig gebruik te vermijden.</waarschuwingen>
-    <soort>Thee</soort>
-    <sku>HP-227867</sku>
-    <barcode>4012824526594</barcode>
-    <price>4.99</price>
-    <compare_at_price/>
-    <available>true</available>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <image>https://klant.hollandpharma.nl/photos/227867/photo.jpg</image>
   </product>
   <product>
     <handle>yogi-tea-women-s-energy-bio-17-zakjes</handle>
