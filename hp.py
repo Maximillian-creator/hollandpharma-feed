@@ -27,6 +27,9 @@ import os
 import re
 import time
 
+import lamberts
+import nutergia
+
 BASIS = "https://klant.hollandpharma.nl"
 UA = "Mozilla/5.0 (GoodForYou voorraadfeed; klant van Holland Pharma)"
 PAUZE_S = 0.6
@@ -38,6 +41,11 @@ VOORRAAD = {6: 20, 5: 10, 4: 5, 3: 2}
 
 # Merknaam zoals hij op de pagina staat → zoals hij in onze winkel heet.
 MERKNAAM = {"Klepper&Klepper": "Klepper & Klepper"}
+
+# Namen en inhoud die Holland Pharma fout of rommelig heeft. Al bij het lezen hersteld, zodat de update-
+# en de add-feed dezelfde titel en handle geven als het product in de winkel.
+OMSCHRIJVING = {**lamberts.OMSCHRIJVING, **nutergia.OMSCHRIJVING}
+INHOUD = {**lamberts.INHOUD, **nutergia.INHOUD}
 
 
 def _cp1252_terugval(fout: UnicodeDecodeError):
@@ -217,8 +225,8 @@ def lees_product(pagina: str, artikel: str) -> dict:
     p = {
         "artikel": artikel,
         "merk": MERKNAAM.get(merk, merk),
-        "omschrijving": dl.get("Omschrijving", ""),
-        "inhoud": dl.get("Inhoud", ""),
+        "omschrijving": OMSCHRIJVING.get(artikel, dl.get("Omschrijving", "")),
+        "inhoud": INHOUD.get(artikel, dl.get("Inhoud", "")),
         "ean": dl.get("EAN code", ""),
         "artikelgroep": dl.get("Artikelgroep", ""),
         "beschikbaarheid": dl.get("Beschikbaarheid", ""),

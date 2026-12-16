@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 import add_scraper
 import hp
 import lamberts
+import nutergia
 import scraper
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -76,7 +77,7 @@ def test_voorraadbalk():
 
 def test_witte_lijst_geldig():
     merken, los, weg = hp.lees_witte_lijst(os.path.join(HIER, "witte_lijst.txt"))
-    assert merken == ["Klepper&Klepper", "Barkleys", "Pukka", "Yogi Tea", "Piramide", "Lamberts"]
+    assert merken == ["Klepper&Klepper", "Barkleys", "Pukka", "Yogi Tea", "Piramide", "Lamberts", "Nutergia"]
     assert all(a.isdigit() for a in los) and all(a.isdigit() for a in weg)
 
 
@@ -305,3 +306,93 @@ def test_lamberts_stopt_bij_halve_lijst():
             return R()
     with pytest.raises(SystemExit):
         lamberts.haal_alles(S())
+
+
+# ── Nutergia: etiket van nutergia.com, prijs/voorraad/barcode van Holland Pharma (16-12-2026) ──
+
+def _nutergia():
+    with open(os.path.join(HIER, "testdata", "nutergia.json"), encoding="utf-8") as f:
+        d = json.load(f)
+    return d["holland_pharma"], {k: nutergia.lees(v) for k, v in d["nutergia_com"].items()}
+
+
+def _nut(artikel):
+    hp_, bron = _nutergia()
+    return nutergia.verrijk(hp_[artikel], bron)
+
+
+def test_nutergia_prijs_voorraad_en_barcode_blijven_van_holland_pharma():
+    hp_, bron = _nutergia()
+    for a in ("937342", "970813", "289501", "290660", "937350"):
+        v = nutergia.verrijk(hp_[a], bron)
+        assert v["verrijkt"] and v["ingredienten"] and v["gebruik"] and v["fotos"]
+        assert len(v["samenstelling"]) > 2 and not any("\n" in c for r in v["samenstelling"] for c in r)
+        for veld in ("artikel", "merk", "avp", "balk", "ean", "btw"):
+            assert v[veld] == hp_[a][veld]
+
+
+def test_nutergia_smaak_krijgt_eigen_kolom_en_ingredienten():
+    cacao, vanille = _nut("937342"), _nut("937343")
+    assert "cacaopoeder" in cacao["ingredienten"] and "cacaopoeder" not in vanille["ingredienten"]
+    assert "Vanillesmaak" not in cacao["ingredienten"] and "MELK" in cacao["ingredienten"]
+    assert cacao["samenstelling"][0][1] == "Per 30 g" and cacao["samenstelling"] != vanille["samenstelling"]
+    assert "cacao" in cacao["fotos"][0] and "vanille" in vanille["fotos"][0]
+
+
+def test_nutergia_gecombineerde_rij_wordt_gesplitst():
+    r = {x[0]: x[1] for x in _nut("937350")["samenstelling"]}
+    assert (r["Vetstoffen"], r["waarvan verzadigde vetzuren"]) == ("0,3 g", "0 g")
+    assert (r["Koolhydraten"], r["waarvan suikers"]) == ("21 g", "15 g")
+
+
+def test_nutergia_ontbrekende_waarschuwing_en_gehalte_hersteld():
+    confort = lamberts.beschrijving(_nut("970813"))          # Nederlandse pagina: geen enkele voorzorg
+    assert "hormoonafhankelijke kanker (hop)" in confort and "Afgeraden voor zwangere vrouwen" in confort
+    assert "Extract van salie" in confort
+    r = {x[0]: x[1] for x in _nut("290660")["samenstelling"]}
+    assert r["L-glutamine"] == "1000 mg"                     # Nederlandse pagina: 100 mg
+    d = _nut("289501")
+    assert "zonnebloemolie" in d["ingredienten"] and "oolzaad" not in d["ingredienten"]
+    assert "vanaf 11 jaar" in d["gebruik"] and "10 jaar" not in d["gebruik"]
+
+
+def test_nutergia_geen_medische_toepassingen_in_de_tekst():
+    for a in ("937342", "970813", "289501", "290660"):
+        assert "aanbevolen?" not in " ".join(_nut(a)["intro"])
+
+
+def test_nutergia_allergenen_in_hoofdletters_maar_melkzuur_niet():
+    assert nutergia._ingredienten("1", "visolie, soja, melkzuur, visgelatine, vissen") == \
+        "visolie, SOJA, melkzuur, VISgelatine, VISSEN"
+
+
+def test_nutergia_elke_uitzondering_hoort_bij_een_gekoppeld_artikel():
+    slugs = {p.split("/")[-1] for p in nutergia.KOPPEL.values()}
+    for tabel in (nutergia.SAMENSTELLING, nutergia.SAMENSTELLING_VOORAF, nutergia.INGREDIENTEN, nutergia.CEL,
+                  nutergia.REGEL, nutergia.VOORZORGEN, nutergia.EXTRA):
+        assert set(tabel) <= slugs, set(tabel) - slugs
+    assert set(nutergia.FOTO) | nutergia.FOTO_HP | set(nutergia.SMAAK) | set(nutergia.INHOUD) <= set(nutergia.KOPPEL)
+    weg = hp.lees_witte_lijst(os.path.join(HIER, "witte_lijst.txt"))[2]
+    assert not set(nutergia.KOPPEL) & set(weg)
+
+
+def test_nutergia_add_feed_tags():
+    root, _, _ = add_scraper.bouw(["290660"], {"290660": dict(_nut("290660"), avp=9.95, balk=6)})
+    k = root.find("product")
+    tags = k.findtext("tags").split(", ")
+    assert "drempelvuller" not in tags and {"burst", "nutergia", "hollandpharma"} <= set(tags)
+    assert k.findtext("product_type") == "Supplement" and k.findtext("published") == "false"
+
+
+def test_nutergia_stopt_als_de_site_is_omgebouwd(monkeypatch):
+    import pytest
+
+    class S:
+        def get(self, *a, **k):
+            class R:
+                text = "<h1>Nieuw</h1>"
+                raise_for_status = staticmethod(lambda: None)
+            return R()
+    monkeypatch.setattr(nutergia.time, "sleep", lambda s: None)
+    with pytest.raises(SystemExit):
+        nutergia.haal_alles(S(), list(nutergia.KOPPEL))

@@ -24,6 +24,9 @@ merk: Piramide
 # 'Lamberts Clinic Pack' is bij Holland Pharma een apart merk en komt dus niet mee.
 merk: Lamberts
 
+# Nutergia (16-12-2026, Max: nieuw merk). Etiket en foto komen van nutergia.com (koppeling in nutergia.py).
+merk: Nutergia
+
 # Supplementen die al in de winkel staan (23-11-2026, Max: "Nutribites via Holland Pharma").
 # 15 van de 17 staan in de winkel met SKU NB180xxx; Stock Sync koppelt ze op barcode (EAN).
 bijwerken: Nutribites
@@ -36,4 +39,18 @@ bijwerken: Nutribites
 -905111  # idem
 -905112  # idem
 -905157  # idem
+-200752  # Nutergia display Ergykid, geen product (16-12-2026)
+-200753  # Nutergia display Detox, geen product
+# Nutergia, oude versies: de barcode hoort niet bij het huidige etiket (andere samenstelling of inhoud).
+# De nieuwe versie heeft bij Holland Pharma een eigen artikelnummer.
+-946903  # Ergydetox oud; nieuw = 202060
+-962582  # Ergyphilus ATB oud; nieuw = 202555
+-970069  # Ergyphilus Plus Defens oud; nieuw = 202556
+-937330  # Ergy 3; heet nu Ergyomega 3-6-9 (200766)
+-937331  # idem
+-285484  # Ergytonyl; heet nu Ergytonic Phytomineral (289504)
+-962596  # Ergystress Seren 60 capsules oud; de nieuwe (80) heeft Holland Pharma nog niet
+-962584  # Ergyphilus kinderen oud; de nieuwe heeft Holland Pharma nog niet
+-290335  # Ergymag 120+60 promo: tijdelijke verpakking naast de gewone 180
+-962591  # Ergysil gel: huidverzorging, geen supplement
 -795148  # Lamberts Sint-janskruid: gehalte spreekt zichzelf tegen (1332 of 2329 mg); eerst navragen

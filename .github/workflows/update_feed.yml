@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scraper.py", "hp.py", "witte_lijst.txt", "requirements.txt", ".github/workflows/update_feed.yml"]
+    paths: ["scraper.py", "hp.py", "lamberts.py", "nutergia.py", "witte_lijst.txt", "requirements.txt", ".github/workflows/update_feed.yml"]
 
 permissions:
   contents: write

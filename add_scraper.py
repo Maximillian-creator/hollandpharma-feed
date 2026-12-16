@@ -18,6 +18,8 @@ komt NIET in de add-feed (wel in de update-feed): eerst het etiket, dan de winke
 Lamberts (16-12-2026): etiket en foto's komen van lamberts.nl (zie lamberts.py); prijs, voorraad
 en barcode van Holland Pharma. Deze producten krijgen de tags `burst` en `lamberts`, type
 Supplement, en nooit `drempelvuller`: in de winkelwagen-vuller horen geen supplementen.
+
+Nutergia (16-12-2026): zelfde aanpak, etiket en foto van nutergia.com (zie nutergia.py).
 """
 from __future__ import annotations
 
@@ -26,6 +28,7 @@ import xml.etree.ElementTree as ET
 
 import hp
 import lamberts
+import nutergia
 from scraper import save_xml
 
 OUTPUT_FILE = "hollandpharma_add_feed.xml"
@@ -33,6 +36,9 @@ OUTPUT_FILE = "hollandpharma_add_feed.xml"
 # Tot dit bedrag (adviesprijs incl. btw) krijgt een product de tag `drempelvuller` en komt het
 # in de winkelwagen-vuller. Duurdere artikelen (cadeauverpakkingen) komen wel in de winkel.
 DREMPEL_MAX = 15.00
+
+# Supplementmerken met een eigen etiketbron: {merk: tag}.
+SUPPLEMENT = {lamberts.MERK: "lamberts", nutergia.MERK: "nutergia"}
 
 
 def beschrijving(p: dict) -> str:
@@ -74,9 +80,9 @@ def bouw(artikelen: list[str], gelezen: dict[str, dict]) -> tuple[ET.Element, li
         if not leverbaar:
             niet_leverbaar.append(f"{artikel} {p['merk']} {p['omschrijving']}")
             continue
-        supplement = p["merk"] == lamberts.MERK
+        supplement = p["merk"] in SUPPLEMENT
         vuller = "drempelvuller" if p["avp"] <= DREMPEL_MAX and not supplement else ""
-        extra = ("burst", "lamberts") if supplement else ()
+        extra = ("burst", SUPPLEMENT[p["merk"]]) if supplement else ()
         fotos = p.get("fotos") or [p["foto"]]
         tags = ", ".join(t for t in (vuller, *extra, "hollandpharma", p["artikelgroep"].lower(), hp.btw_tag(p)) if t)
         # Plat: één <product>-regel, geen geneste <variants>. Stock Sync leest een
@@ -112,6 +118,15 @@ def main() -> None:
         gelezen.update({a: lamberts.verrijk(gelezen[a], bron) for a in eigen})
         print(f"   Lamberts: {sum(1 for a in eigen if gelezen[a].get('verrijkt'))} van de {len(eigen)} "
               "artikelen met het etiket van lamberts.nl")
+    eigen = [a for a, p in gelezen.items() if p.get("merk") == nutergia.MERK]
+    if eigen:
+        bron = nutergia.haal_alles(s, eigen)
+        gelezen.update({a: nutergia.verrijk(gelezen[a], bron) for a in eigen})
+        print(f"   Nutergia: {sum(1 for a in eigen if gelezen[a].get('verrijkt'))} van de {len(eigen)} "
+              "artikelen met het etiket van nutergia.com")
+        for a in eigen:
+            if a not in nutergia.KOPPEL:
+                print(f"   NIEUW bij Nutergia, nog niet gekoppeld in nutergia.py: {a} {gelezen[a]['omschrijving']}")
     root, zonder_etiket, niet_leverbaar = bouw(artikelen, gelezen)
     for regel in zonder_etiket:
         print(f"   NIET in de add-feed (geen ingrediëntenlijst op de pagina): {regel}")

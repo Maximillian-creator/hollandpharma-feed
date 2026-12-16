@@ -1,0 +1,476 @@
+{
+ "holland_pharma": {
+  "937342": {
+   "artikel": "937342",
+   "merk": "Nutergia",
+   "omschrijving": "Ergynutril cacao",
+   "inhoud": "300 Gram",
+   "ean": "3664524000976",
+   "artikelgroep": "Overig vitaminen/mineralen",
+   "beschikbaarheid": "ruim voldoende voorraad",
+   "balk": 6,
+   "avp": 27.9,
+   "btw": "L (9%)",
+   "foto": "https://klant.hollandpharma.nl/photos/937342/photo.jpg",
+   "voedingswaarde": [
+    [
+     "",
+     "Samenstelling per dagdosering van 30 gram:"
+    ],
+    [
+     "Energie",
+     "470 kJ / 111 kcal"
+    ],
+    [
+     "Vetstoffen",
+     "< 0,5 g"
+    ],
+    [
+     "Waarvan verzadigde vetzuren",
+     "0,3 g"
+    ],
+    [
+     "Koolhydraten",
+     "2,3 g"
+    ],
+    [
+     "Waarvan suikers",
+     "1,3 g"
+    ],
+    [
+     "Voedingsvezels",
+     "< 0,5 g"
+    ],
+    [
+     "Eiwitten",
+     "24 g"
+    ],
+    [
+     "Zout",
+     "0,18 g"
+    ],
+    [
+     "Glutamine",
+     "253 mg"
+    ],
+    [
+     "Kalium",
+     "300 mg"
+    ],
+    [
+     "Magnesium",
+     "56 mg"
+    ],
+    [
+     "Zink",
+     "1,5 mg"
+    ],
+    [
+     "Jodium",
+     "22,5 μg"
+    ],
+    [
+     "Chroom",
+     "6 μg"
+    ],
+    [
+     "Vitamine B1",
+     "0,17 mg"
+    ],
+    [
+     "Vitamine B2",
+     "0,21 mg"
+    ],
+    [
+     "Vitamine B3",
+     "2,4 mg"
+    ],
+    [
+     "Vitamine B6",
+     "0,21 mg"
+    ],
+    [
+     "Vitamine B9",
+     "30 μg"
+    ],
+    [
+     "Vitamine B12",
+     "0,38 μg"
+    ],
+    [
+     "",
+     "*RI = Referentie-Inname"
+    ]
+   ],
+   "ingredienten": "Wei-isolaat (emulgatoren: SOJA- en zonnebloemlecithine) (MELK) [EU-oorsprong], cacaopoeder, rietsuiker, natuurlijke aroma’s, L-glutamine, kaliumcarbonaat, magnesiumcitraat, vitamine B1 (thiaminehydrochloride), B2 (riboflavine), B3 (nicotinamide), B6 (pyridoxinehydrochloride), B9 (pteroylmonoglutaminezuur), B12 (cyanocobalamine), zinksulfaat, kaliumjodaat, chroomchloride.",
+   "gebruik": "Roer 30 g poeder (ofwel 3 afgestreken doseerlepels) door 80 ml water of melk en schud daarna goed in een shaker. Doseerlepel inbegrepen.Dankzij zijn cacaosmaak kan ERGYNUTRIL koud of lauw worden geconsumeerd bij het ontbijt en/of tijdens de maaltijd. Drink 1,5 à 2 liter water per dag. Na bereiding snel verbruiken.",
+   "bewaren": "Buiten het bereik van kinderen bewaren, op een droge plaats, bij een temperatuur onder de 25°C.",
+   "verantwoordelijk": "Nutergia Benelux\nDit product is een voedingssupplement.\nAanbevolen dosering niet overschrijden.\nEen gevarieerde, evenwichtige voeding en een gezonde levensstijl zijn belangrijk. Een voedingssupplement is geen vervanging voor een gevarieerde voeding.\nBuiten bereik van jonge kinderen houden.\nDroog, afgesloten en bij kamertemperatuur bewaren, tenzij anders geadviseerd op het etiket.\nRaadpleeg een deskundige alvorens supplementen te gebruiken in geval van zwangerschap, lactatie, medicijngebruik en ziekte."
+  },
+  "937343": {
+   "artikel": "937343",
+   "merk": "Nutergia",
+   "omschrijving": "Ergynutril vanille",
+   "inhoud": "300 Gram",
+   "ean": "3664524000969",
+   "artikelgroep": "Overig vitaminen/mineralen",
+   "beschikbaarheid": "geen voorraad",
+   "balk": 1,
+   "avp": 27.9,
+   "btw": "L (9%)",
+   "foto": "https://klant.hollandpharma.nl/photos/937343/photo.jpg",
+   "voedingswaarde": [
+    [
+     "",
+     "Samenstelling per dagdosering van 30 gram:"
+    ],
+    [
+     "Energie",
+     "471 kJ / 111 kcal"
+    ],
+    [
+     "Vetstoffen",
+     "< 0,5 g"
+    ],
+    [
+     "Waarvan verzadigde vetzuren",
+     "0,1 g"
+    ],
+    [
+     "Koolhydraten",
+     "3,3 g"
+    ],
+    [
+     "Waarvan suikers",
+     "2,4 g"
+    ],
+    [
+     "Voedingsvezels",
+     "< 0,5 g"
+    ],
+    [
+     "Eiwitten",
+     "24 g"
+    ],
+    [
+     "Zout",
+     "0,17 g"
+    ],
+    [
+     "Glutamine",
+     "253 mg"
+    ],
+    [
+     "Kalium",
+     "300 mg"
+    ],
+    [
+     "Magnesium",
+     "56 mg"
+    ],
+    [
+     "Zink",
+     "1,5 mg"
+    ],
+    [
+     "Jodium",
+     "22,5 μg"
+    ],
+    [
+     "Chroom",
+     "6 μg"
+    ],
+    [
+     "Vitamine B1",
+     "0,17 mg"
+    ],
+    [
+     "Vitamine B2",
+     "0,21 mg"
+    ],
+    [
+     "Vitamine B3",
+     "2,4 mg"
+    ],
+    [
+     "Vitamine B6",
+     "0,21 mg"
+    ],
+    [
+     "Vitamine B9",
+     "30 μg"
+    ],
+    [
+     "Vitamine B12",
+     "0,38 μg"
+    ],
+    [
+     "",
+     "*RI = Referentie-Inname"
+    ]
+   ],
+   "ingredienten": "Wei-isolaat (emulgatoren: SOJA- en zonnebloemlecithine) (MELK) [EU-oorsprong], rietsuiker, natuurlijke aroma’s, kaliumcarbonaat, magnesiumcitraat, L-glutamine, vitamine B1 (thiaminehydrochloride), B2 (riboflavine), B3 (nicotinamide), B6 (pyridoxinehydrochloride), B9 (pteroylmonoglutaminezuur), B12 (cyanocobalamine), zinksulfaat, kaliumjodaat, chroomchloride.",
+   "gebruik": "Roer 30 g poeder (ofwel 3 afgestreken doseerlepels) door 80 ml water of melk en schud daarna goed in een shaker. Doseerlepel inbegrepen.Dankzij zijn vanillesmaak kan ERGYNUTRIL koud of lauw worden geconsumeerd bij het ontbijt en/of tijdens de maaltijd. Drink 1,5 à 2 liter water per dag. Na bereiding snel verbruiken.",
+   "bewaren": "Buiten het bereik van kinderen bewaren, op een droge plaats, bij een temperatuur onder de 25°C.",
+   "verantwoordelijk": "Nutergia Benelux\nDit product is een voedingssupplement.\nAanbevolen dosering niet overschrijden.\nEen gevarieerde, evenwichtige voeding en een gezonde levensstijl zijn belangrijk. Een voedingssupplement is geen vervanging voor een gevarieerde voeding.\nBuiten bereik van jonge kinderen houden.\nDroog, afgesloten en bij kamertemperatuur bewaren, tenzij anders geadviseerd op het etiket.\nRaadpleeg een deskundige alvorens supplementen te gebruiken in geval van zwangerschap, lactatie, medicijngebruik en ziekte."
+  },
+  "970813": {
+   "artikel": "970813",
+   "merk": "Nutergia",
+   "omschrijving": "Ergymeno confort",
+   "inhoud": "60 Capsules",
+   "ean": "3664524001607",
+   "artikelgroep": "Overig vitaminen/mineralen",
+   "beschikbaarheid": "ruim voldoende voorraad",
+   "balk": 6,
+   "avp": 26.9,
+   "btw": "L (9%)",
+   "foto": "https://klant.hollandpharma.nl/photos/970813/photo.jpg",
+   "voedingswaarde": [
+    [
+     "",
+     "Samenstelling per dagdosering van 2 capsules:"
+    ],
+    [
+     "Salie extract",
+     "375 mg"
+    ],
+    [
+     "Hop extract",
+     "100 mg"
+    ],
+    [
+     "GABA",
+     "70 mg"
+    ],
+    [
+     "Magnesium",
+     "56 mg"
+    ],
+    [
+     "Zink",
+     "6 mg"
+    ],
+    [
+     "Koper",
+     "0,15 mg"
+    ],
+    [
+     "Selenium",
+     "33 μg"
+    ],
+    [
+     "Chroom",
+     "24 μg"
+    ],
+    [
+     "Vitamine B1",
+     "1,1 mg"
+    ],
+    [
+     "Vitamine B2",
+     "1,4 mg"
+    ],
+    [
+     "Vitamine B3",
+     "16 mg"
+    ],
+    [
+     "Vitamine B5",
+     "6 mg"
+    ],
+    [
+     "Vitamine B6",
+     "1,4 mg"
+    ],
+    [
+     "Gemethyleerde vitamine B9",
+     "200 μg"
+    ],
+    [
+     "",
+     "*RI = Referentie-Inname"
+    ]
+   ],
+   "ingredienten": "Extracten van salie (Salvia officinalis L.) en hop (Humulus lupulus L.), magnesiumbisglycinaat, GABA (gamma-aminoboterzuur), magnesiumoxide, zinkgluconaat, vitamine B1 (thiaminehydrochloride), B2 (riboflavine), B3 (nicotinamide), B5 (calcium-D-pantothenaat), B6 (pyridoxinehydrochloride) en B9 (calcium-L-methylfolaat), antiklontermiddel: magnesiumzouten van vetzuren; natriumseleniet, chroomchloride, kopergluconaat. Capsule: VISgelatine.",
+   "gebruik": "2 capsules per dag, tijdens het avondeten.",
+   "verantwoordelijk": "Nutergia Benelux\nDit product is een voedingssupplement.\nAanbevolen dosering niet overschrijden.\nEen gevarieerde, evenwichtige voeding en een gezonde levensstijl zijn belangrijk. Een voedingssupplement is geen vervanging voor een gevarieerde voeding.\nBuiten bereik van jonge kinderen houden.\nDroog, afgesloten en bij kamertemperatuur bewaren, tenzij anders geadviseerd op het etiket.\nRaadpleeg een deskundige alvorens supplementen te gebruiken in geval van zwangerschap, lactatie, medicijngebruik en ziekte."
+  },
+  "289501": {
+   "artikel": "289501",
+   "merk": "Nutergia",
+   "omschrijving": "Ergy D plus",
+   "inhoud": "15 Milliliter",
+   "ean": "3664524001867",
+   "artikelgroep": "Overig vitaminen/mineralen",
+   "beschikbaarheid": "voldoende voorraad",
+   "balk": 5,
+   "avp": 19.9,
+   "btw": "L (9%)",
+   "foto": "https://klant.hollandpharma.nl/photos/289501/photo.jpg"
+  },
+  "290660": {
+   "artikel": "290660",
+   "merk": "Nutergia",
+   "omschrijving": "Ergyprotect confort",
+   "inhoud": "60 Capsules",
+   "ean": "3664524001928",
+   "artikelgroep": "Overig vitaminen/mineralen",
+   "beschikbaarheid": "ruim voldoende voorraad",
+   "balk": 6,
+   "avp": 21.9,
+   "btw": "L (9%)",
+   "foto": "https://klant.hollandpharma.nl/photos/290660/photo.jpg"
+  },
+  "937350": {
+   "artikel": "937350",
+   "merk": "Nutergia",
+   "omschrijving": "Ergysport regen exotisch",
+   "inhoud": "450 Gram",
+   "ean": "3664524000075",
+   "artikelgroep": "Overig vitaminen/mineralen",
+   "beschikbaarheid": "voldoende voorraad",
+   "balk": 5,
+   "avp": 22.9,
+   "btw": "L (9%)",
+   "foto": "https://klant.hollandpharma.nl/photos/937350/photo.jpg",
+   "voedingswaarde": [
+    [
+     "",
+     "Samenstelling per dagdosering van 2 doses (30 gram):"
+    ],
+    [
+     "Energie",
+     "464 kJ / 109 kcal"
+    ],
+    [
+     "Vetstoffen",
+     "0,3 g"
+    ],
+    [
+     "waarvan verzadigde vetzuren",
+     "0 g"
+    ],
+    [
+     "Koolhydraten",
+     "21 g"
+    ],
+    [
+     "waarvan suikers",
+     "15 g"
+    ],
+    [
+     "Eiwitten",
+     "6 g"
+    ],
+    [
+     "Zout",
+     "0,59 g"
+    ],
+    [
+     "Natrium",
+     "237 mg"
+    ],
+    [
+     "BCAA's",
+     "1449 mg"
+    ],
+    [
+     "Glutamine",
+     "147 mg"
+    ],
+    [
+     "Kalium",
+     "116 mg (6% VNR*)"
+    ],
+    [
+     "Taurine",
+     "59 mg"
+    ],
+    [
+     "Calcium",
+     "125 mg (16% VNR*)"
+    ],
+    [
+     "Magnesium",
+     "88 mg (23% VNR*)"
+    ],
+    [
+     "Fosfor",
+     "46 mg (7% VNR*)"
+    ],
+    [
+     "Zink",
+     "3,1 mg (30% VNR*)"
+    ],
+    [
+     "Ijzer",
+     "0,9 mg (6% VNR*)"
+    ],
+    [
+     "Mangaan",
+     "0,33 mg (16% VNR*)"
+    ],
+    [
+     "Koper",
+     "0,18 mg (18% VNR*)"
+    ],
+    [
+     "Molybdeen",
+     "22,5 µg (45% VNR*)"
+    ],
+    [
+     "Selenium",
+     "11 µg (19% VNR*)"
+    ],
+    [
+     "Vitamine B1",
+     "0,3 mg (30% VNR*)"
+    ],
+    [
+     "Vitamine B2",
+     "0,5 mg (32% VNR*)"
+    ],
+    [
+     "Vitamine B6",
+     "0,4 mg (30% VNR*)"
+    ],
+    [
+     "Vitamine B9",
+     "60 µg (30% VNR*)"
+    ],
+    [
+     "Vitamine B12",
+     "0,8 µg (30% VNR*)"
+    ],
+    [
+     "Vitamine A",
+     "240 µg (30% VNR*)"
+    ],
+    [
+     "Vitamine C",
+     "72 mg (90% VNR*)"
+    ],
+    [
+     "Vitamine E",
+     "3,6 mg (30% VNR*)"
+    ],
+    [
+     "",
+     "*Voedingswaardereferenties"
+    ]
+   ],
+   "ingredienten": "Dextrose, melkwei-eiwitten (MELK) (emulgator: sojalecithine), maltodextrine, fructose, stoffen voor de aanvoer van mineralen (natrium-, calcium- en kaliumcitraat, magnesiumcarbonaat, natriumbicarbonaat, zinkgluconaat, ijzer-, mangaan- en kopersulfaat, natriummolybdaat en -seleniet), verdikkingsmiddel: natriumalginaat (zuurteregelaars: natriumdifosfaat en calciumdifosfaat en -sulfaat); aroma’s, vitaminen (A, C, E, B1, B2, B6, B9, B12), L-glutamine, zout, rodebietensappoeder, kleurstof: bètacaroteen; taurine.",
+   "gebruik": "Los na een fysieke inspanning 2 doses (30 g) op in 500 ml water.Als u een sport beoefent waarbij een inspanning van meer dan 4 uur nodig is, kunt u ERGYSPORT REGEN\" gebruiken als inspanningsdrank vanaf het 4e uur, en de aanvoer van koolhydraten aanvullen met repen of vruchtenmoes.Om te drinken in de 30 minuten die volgen op de inspanning. Na bereiding snel verbruiken.",
+   "bewaren": "Buiten het bereik van kinderen bewaren, op een koele en droge plaats.",
+   "verantwoordelijk": "Nutergia Benelux\nDit product is een voedingssupplement.\nAanbevolen dosering niet overschrijden.\nEen gevarieerde, evenwichtige voeding en een gezonde levensstijl zijn belangrijk. Een voedingssupplement is geen vervanging voor een gevarieerde voeding.\nBuiten bereik van jonge kinderen houden.\nDroog, afgesloten en bij kamertemperatuur bewaren, tenzij anders geadviseerd op het etiket.\nRaadpleeg een deskundige alvorens supplementen te gebruiken in geval van zwangerschap, lactatie, medicijngebruik en ziekte."
+  }
+ },
+ "nutergia_com": {
+  "eiwitpreparaten/ergynutril": "<h1>ERGYNUTRIL</h1> </div> <div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"RwvU1MD0XywOqdHA9fDh\" role=\"region\"> <div> <div> <!--[if BLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div> <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/4183/conversions/ergynutril-cacao-12-23-square-1000.webp\" loading=\"lazy\" > </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div></div> </div> <!--[if BLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div> <button type=\"button\" wire:click=\"showConditioning(659)\" > <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/6973/conversions/ergynutril-cacao-12-23-square.webp\" > <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> </button> </div> <div> <button type=\"button\" wire:click=\"showConditioning(660)\" > <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/6974/conversions/ergynutril-vanille-12-23-square.webp\" > <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> </button> </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if ENDBLOCK]><![endif]--> </div> </div> </div> </div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"q1BEOfYFl5xZ4VFvo1Jo\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div> <div> <div> <h1>ERGYNUTRIL</h1> <div><p>Eiwitrijk preparaat op basis van wei-isolaat, vitaminen en mineralen.</p> <ul> <li><strong>Instandhouding van de spiermassa</strong></li> <li><strong>Verhoging van de spiermassa</strong></li> <li><strong>Om een eiwitarm dieet aan te vullen</strong></li> </ul></div> <div> <div> <span><i ></i></span> </div> <div> <p><strong>1 &agrave; 2 preparaten per dag.</strong></p> </div> </div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;],&quot;dispatches&quot;:[{&quot;name&quot;:&quot;conditioningIdHasChanged&quot;,&quot;params&quot;:[659]},{&quot;name&quot;:&quot;viewItem&quot;,&quot;params&quot;:{&quot;id&quot;:&quot;4759312&quot;,&quot;event_id&quot;:&quot;view_product.6b2261e351f52&quot;,&quot;name&quot;:&quot;ERGYNUTRIL Cacao&quot;,&quot;url&quot;:&quot;https:\\/\\/www.nutergia.com\\/nl\\/nl\\/onze-voedingssupplementen\\/eiwitpreparaten\\/ergynutril?format=Cacao&quot;,&quot;image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6973\\/conversions\\/ergynutril-cacao-12-23-square.webp&quot;,&quot;png_image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6973\\/conversions\\/ergynutril-cacao-12-23-png.png&quot;,&quot;brand&quot;:&quot;nutergia&quot;,&quot;region&quot;:&quot;benelux&quot;,&quot;item_id&quot;:&quot;4759312&quot;,&quot;item_category&quot;:&quot;Eiwitpreparaten&quot;,&quot;price&quot;:27.9,&quot;total_value&quot;:&quot;27.90&quot;,&quot;currency&quot;:&quot;EUR&quot;,&quot;qty&quot;:&quot;1&quot;}}]}\" wire:id=\"ZxahOBtax6WMKRFNUP8f\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div> <div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <label for=\"conditioning-select\">Format</label> <select id=\"conditioning-select\" wire:model.live=\"conditioningId\"> <!--[if BLOCK]><![endif]--> <option value=\"659\">Cacao</option> <option value=\"660\">Vanille</option> <!--[if ENDBLOCK]><![endif]--> </select> <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div > <div> <label for=\"qty-input\">Hoeveelheid</label> <div role=\"group\"> <button type=\"button\" wire:click=\"decrement\" disabled > <i></i> </button> <input id=\"qty-input\" type=\"text\" wire:model.live=\"qty\" readonly value=\"1\"> <button type=\"button\" wire:click=\"increment\" > <i></i> </button> </div> </div> </div> <!--[if ENDBLOCK]><![endif]--> </div> </div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <span> <span>27,<span>90</span></span> <span>€</span> </span> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <p><i></i> Op voorraad </p> <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> </div> <div> <!--[if BLOCK]><![endif]--> <button wire:click=\"addToCart\" > In winkelmandje </button> <!--[if ENDBLOCK]><![endif]--> </div> </div> </div> <div role=\"status\" id=\"cart-notification-status\"></div> </div> <div> <a href=\"#\" ><i></i> <span>Aan mijn favorieten toevoegen</span></a> <p> <span><i></i></span> <a target=\"_blank\" href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/eiwitpreparaten/ergynutril\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://twitter.com/intent/tweet?text=ERGYNUTRIL+-+&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/eiwitpreparaten/ergynutril\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://www.linkedin.com/sharing/share-offsite?mini=true&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/eiwitpreparaten/ergynutril&amp;title=ERGYNUTRIL+-+&amp;summary=Extra+linkedin+summary+can+be+passed+here\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://wa.me/?text=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/eiwitpreparaten/ergynutril\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> </p> </div> </div> <div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div id=\"productAccordion\"> <div> <h2 id=\"flush-headingOne\"> <button type=\"button\" > <span>Beschrijving</span> </button> </h2> <div id=\"description\" > <div> <p><p><strong>ERGYNUTRIL&nbsp;</strong>is een assortiment&nbsp;<strong>preparaten die rijk zijn aan wei-eiwitten,&nbsp;</strong>met bijzonder lekkere smaken <strong>(vanille of cacao).</strong> Deze preparaten, bedoeld voor mensen die een aanvulling op hun voeding wensen, zorgen voor een&nbsp;<strong>dagelijkse toereikende aanvoer&nbsp;</strong>van aminozuren en eiwitten, essenti&euml;le bestanddelen van spieren en weefsels.</p> <p><strong>ERGYNUTRIL</strong>, dat zijn 2&nbsp;<strong>wetenschappelijk ontwikkelde&nbsp;</strong>producten op basis van een isolaat van&nbsp;<strong>niet-gedenatureerde&nbsp;</strong> wei-eiwitten (whey protein), met natuurlijke aroma&rsquo;s, zonder kleurstoffen en zoetstoffen voor een maximaal natuurlijk karakter. De formules zijn rijk aan eiwitten (<strong>80% per portie</strong>) en bevatten amper 3,3 g koolhydraten per dosis. Ze zijn versterkt met&nbsp;<strong>6 vitaminen en 5 mineralen</strong>, en verrijkt met glutamine.&nbsp;</p> <p>De eiwitten in&nbsp;<strong>ERGYNUTRIL&nbsp;</strong>zijn in het bijzonder geschikt in uiteenlopende situaties:</p> <ul> <li>wanneer de spiermassa afneemt (bij 50-plussers, in geval van een langdurige immobilisatie)</li> <li>wanneer de behoeften toenemen (vanaf de leeftijd van 50 jaar hebben de spieren meer eiwitten nodig om de spiermassa in stand te houden), helpen eiwitten om de spiermassa te vergroten en in stand te houden.</li> <li>om de recuperatie te ondersteunen.</li> <li>voor sporters en hun lichaamsbeweging, om de spiermassa in optimale vorm te houden.</li> </ul></p> <h6>Wanneer is het product aanbevolen?</h6> <p><p><strong>ERGYNUTRIL&nbsp;</strong><strong>vanille of cacao </strong>kan koud of lauw worden gedronken, tijdens een maaltijd of als tussendoortje.</p></p> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTwo\"> <button type=\"button\" > <span>Samenstelling</span> </button> </h2> <div id=\"composition\"> <div> <div> <div> <div> <div id=\"compositionTable\"> <figure> <table> <thead> <tr> <th>&nbsp;</th> <th><strong>Vanille <br />(per 30 g)</strong></th> <th>Cacao<br />(per 30g)</th> <th>Referentie-Innames</th> </tr> </thead> <tbody> <tr> <td>Energie</td> <td> <p>471 kJ / 111 kcal</p> </td> <td> <p>470 kJ / 111 kcal</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Vetstoffen</td> <td> <p>&lt; 0,5 g&nbsp;</p> </td> <td> <p>&lt; 0,5 g&nbsp;</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>&nbsp; &nbsp; &nbsp;Waarvan verzadigde vetzuren</td> <td> <p>0,1 g&nbsp;</p> </td> <td> <p>0,3 g&nbsp;</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Koolhydraten</td> <td> <p>3,3 g&nbsp;</p> </td> <td> <p>2,3 g&nbsp;</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>&nbsp; &nbsp; &nbsp;Waarvan suikers</td> <td> <p>2,4 g&nbsp;</p> </td> <td> <p>1,3 g</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Voedingsvezels</td> <td> <p>&lt; 0,5 g</p> </td> <td> <p>&lt; 0,5 g</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Eiwitten</td> <td> <p>24 g</p> </td> <td> <p>24 g</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Zout</td> <td> <p>0,17 g</p> </td> <td> <p>0,18 g</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Glutamine</td> <td> <p>253 mg</p> </td> <td> <p>253 mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Kalium</td> <td> <p>300 mg</p> </td> <td> <p>300 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Magnesium</td> <td> <p>56 mg</p> </td> <td> <p>56 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Zink</td> <td> <p>1,5 mg</p> </td> <td> <p>1,5 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Jodium</td> <td> <p>22,5 &mu;g</p> </td> <td> <p>22,5 &mu;g</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Chroom</td> <td> <p>6 &mu;g</p> </td> <td> <p>6 &mu;g</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Vitamine B1</td> <td> <p>0,17 mg</p> </td> <td> <p>0,17 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Vitamine B2</td> <td> <p>0,21 mg</p> </td> <td> <p>0,21 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Vitamine B3</td> <td> <p>2,4 mg</p> </td> <td> <p>2,4 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Vitamine B6</td> <td> <p>0,21 mg</p> </td> <td> <p>0,21 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Vitamine B9</td> <td> <p>30 &mu;g</p> </td> <td> <p>30 &mu;g</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Vitamine B12</td> <td> <p>0,38 &mu;g</p> </td> <td> <p>0,38 &mu;g</p> </td> <td> <p>15 %</p> </td> </tr> </tbody> </table> </figure> </div> </div> </div> <div> <h5>Ingrediëntenlijst:</h5> <p><p><strong>Vanillesmaak:</strong><br />Wei-isolaat (emulgatoren: <strong><em>soja-</em></strong><em> </em>en zonnebloemlecithine) <strong><em>(melk)</em></strong><em> </em>[EU-oorsprong], rietsuiker, natuurlijke aroma&rsquo;s, kaliumcarbonaat, magnesiumcitraat, L-glutamine, vitamine B1 (thiaminehydrochloride), B2 (riboflavine), B3 (nicotinamide), B6 (pyridoxinehydrochloride), B9 (pteroylmonoglutaminezuur), B12 (cyanocobalamine), zinksulfaat, kaliumjodaat, chroomchloride.</p> <p>Kan sporen bevatten van <strong><em>ei, gluten, mosterd, vis, selderie, schaalvruchten.</em></strong><em>&nbsp;</em></p> <p><strong>Cacaosmaak:<br /></strong>Wei-isolaat (emulgatoren: <strong><em>soja-</em></strong><em> </em>en zonnebloemlecithine) <strong><em>(melk)</em></strong><em> </em>[EU-oorsprong], cacaopoeder, rietsuiker, natuurlijke aroma&rsquo;s, L-glutamine, kaliumcarbonaat, magnesiumcitraat, vitamine B1 (thiaminehydrochloride), B2 (riboflavine), B3 (nicotinamide), B6 (pyridoxinehydrochloride), B9 (pteroylmonoglutaminezuur), B12 (cyanocobalamine), zinksulfaat, kaliumjodaat, chroomchloride.</p> <p>Kan sporen bevatten van <strong><em>ei, gluten, mosterd, vis, selderie, schaalvruchten.</em></strong></p></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTips\"> <button type=\"button\" > <span>Gebruiks-/Conserveringsadvies:</span> </button> </h2> <div id=\"tips\"> <div> <div> <div> <p><p><strong>Roer 30 g poeder (ofwel 3 afgestreken doseerlepels)</strong> door 80 ml water of melk en schud daarna goed in een shaker. Neem indien nodig nog een dosis of verdubbel deze. Dankzij zijn vanille- of cacaosmaak kan ERGYNUTRIL koud of lauw worden geconsumeerd bij het ontbijt en/of tijdens de maaltijd. Drink 1,5 &agrave; 2 liter water per dag. Doseerlepel inbegrepen.</p> <p>Na bereiding snel verbruiken. Buiten het bereik van kinderen bewaren, op een droge plaats, bij een temperatuur onder de 25&deg;C.</p></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingPrecautions\"> <button type=\"button\" > <span>Voorzorgen bij gebruik</span> </button> </h2> <div id=\"precautions\" > <div> <div> <p>Het product is geen vervanging van een gevarieerde en evenwichtige voeding en een gezonde levensstijl. De aanbevolen dagelijkse hoeveelheid niet overschrijden.</p> </div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div> <div> <div> <h3>Ons advies op het gebied van Actieve Cel",
+  "vrouwelijk-welzijn/ergymeno-confort": "<h1>ERGYMENO confort</h1> </div> <div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"uy7TrdsNB0a07Gu6vIKT\" role=\"region\"> <div> <div> <!--[if BLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div> <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/3824/conversions/662619710ae65-square-1000.webp\" loading=\"lazy\" > </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div></div> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> </div> </div> </div> </div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"asUj8AyQpUf4eMfiw2PY\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div> <div> <div> <h1>ERGYMENO confort</h1> <div><p>Voedingssupplement <strong>met fyto-oestrogenen</strong> op basis van planten (salie en hop), GABA, vitaminen en mineralen voor de symptomen van de menopauze, zoals opvliegers, overmatig zweten en prikkelbaarheid.</p> <ul> <li><strong>Hormonale regulering</strong></li> <li><strong>Opvliegers</strong></li> <li><strong>Overmatig zweten</strong></li> </ul></div> <div> <div> <span><i ></i></span> </div> <div> <p><strong>2 capsules per dag, tijdens het avondeten.</strong></p> </div> </div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;],&quot;dispatches&quot;:[{&quot;name&quot;:&quot;conditioningIdHasChanged&quot;,&quot;params&quot;:[624]},{&quot;name&quot;:&quot;viewItem&quot;,&quot;params&quot;:{&quot;id&quot;:&quot;4784807&quot;,&quot;event_id&quot;:&quot;view_product.6b226234f2e7d&quot;,&quot;name&quot;:&quot;ERGYMENO confort 60 caps&quot;,&quot;url&quot;:&quot;https:\\/\\/www.nutergia.com\\/nl\\/nl\\/onze-voedingssupplementen\\/vrouwelijk-welzijn\\/ergymeno-confort?format=60 caps&quot;,&quot;image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6950\\/conversions\\/662619710ae65-square.webp&quot;,&quot;png_image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6950\\/conversions\\/662619710ae65-png.png&quot;,&quot;brand&quot;:&quot;nutergia&quot;,&quot;region&quot;:&quot;benelux&quot;,&quot;item_id&quot;:&quot;4784807&quot;,&quot;item_category&quot;:&quot;Vrouwelijk welzijn&quot;,&quot;price&quot;:26.9,&quot;total_value&quot;:&quot;26.90&quot;,&quot;currency&quot;:&quot;EUR&quot;,&quot;qty&quot;:&quot;1&quot;}}]}\" wire:id=\"MlzE6CnIsqkho7V9E0DK\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div> <div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <label for=\"conditioning-single\">Format</label> <input id=\"conditioning-single\" disabled value=\"60 caps\" > <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div > <div> <label for=\"qty-input\">Hoeveelheid</label> <div role=\"group\"> <button type=\"button\" wire:click=\"decrement\" disabled > <i></i> </button> <input id=\"qty-input\" type=\"text\" wire:model.live=\"qty\" readonly value=\"1\"> <button type=\"button\" wire:click=\"increment\" > <i></i> </button> </div> </div> </div> <!--[if ENDBLOCK]><![endif]--> </div> </div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <span> <span>26,<span>90</span></span> <span>€</span> </span> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <p><i></i> Op voorraad </p> <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> </div> <div> <!--[if BLOCK]><![endif]--> <button wire:click=\"addToCart\" > In winkelmandje </button> <!--[if ENDBLOCK]><![endif]--> </div> </div> </div> <div role=\"status\" id=\"cart-notification-status\"></div> </div> <div> <a href=\"#\" ><i></i> <span>Aan mijn favorieten toevoegen</span></a> <p> <span><i></i></span> <a target=\"_blank\" href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/vrouwelijk-welzijn/ergymeno-confort\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://twitter.com/intent/tweet?text=ERGYMENO+confort+-+&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/vrouwelijk-welzijn/ergymeno-confort\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://www.linkedin.com/sharing/share-offsite?mini=true&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/vrouwelijk-welzijn/ergymeno-confort&amp;title=ERGYMENO+confort+-+&amp;summary=Extra+linkedin+summary+can+be+passed+here\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://wa.me/?text=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/vrouwelijk-welzijn/ergymeno-confort\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> </p> </div> </div> <div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div id=\"productAccordion\"> <div> <h2 id=\"flush-headingOne\"> <button type=\"button\" > <span>Beschrijving</span> </button> </h2> <div id=\"description\" > <div> <p><p><strong>ERGYMENO confort </strong>draagt bij aan het comfort tijdens de menopauze <strong>hop </strong>die helpt bij opvliegers, overmatig zweten en prikkelbaarheid.</p> <p><strong>ERGYMENO confort </strong>heeft bijgevolg een <strong>fyto-oestrogene werking</strong>. De formule wordt aangevuld met <strong>GABA</strong>, de voornaamste inhiberende neurotransmitter van het zenuwstelsel, evenals <strong>5 oligo-elementen en 6 vitaminen</strong>. Vooral <strong>vitamine B6</strong> is interessant, vanwege haar rol in de hormoonhuishouding van de vrouw.</p> <p><strong>Magnesium </strong>ondersteunt de werking van het <strong>zenuwstelsel en helpt vermoeidheid te verminderen.</strong> Vermoeidheid is immers een veelvoorkomende klacht tijdens de menopauze.</p> <p><strong>Chroom</strong> draagt bij aan het behoud van een <strong>normale bloedsuikerspiegel</strong>.</p> <p><strong>Magnesium </strong>en<strong> zink </strong>helpen om<strong> de botten sterk te houden. </strong></p> <p>De <strong>haren</strong>, die tijdens de menopauze vaak brozer worden, worden door <strong>zink</strong> en <strong>selenium</strong> in goede gezondheid gehouden.</p> <p><strong>Zonder soja, kleurstoffen en conserveermiddelen.</strong></p></p> <h6>Wanneer is het product aanbevolen?</h6> <p><p>ERGYMENO confort kan worden aanbevolen om <strong>het vrouwelijk evenwicht te ondersteunen tijdens de menopauze</strong>, in geval van:</p> <ul> <li>&thinsp;<strong>Opvliegers</strong><strong> </strong></li> <li><strong>Overmatig zweten</strong></li> </ul></p> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTwo\"> <button type=\"button\" > <span>Samenstelling</span> </button> </h2> <div id=\"composition\"> <div> <div> <div> <div> <div id=\"compositionTable\"> <figure> <table> <thead> <tr> <th>&nbsp;</th> <th>Pour 2 g&eacute;lules</th> <th>Apports de R&eacute;f&eacute;rence</th> </tr> </thead> <tbody> <tr> <td>Extrait de sauge</td> <td> <p>375 mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td width=\"238\"> <p>Extrait de houblon</p> </td> <td> <p>100 mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>GABA</td> <td> <p>70 mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Magn&eacute;sium</td> <td> <p>56 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>Zinc</td> <td> <p>6 mg</p> </td> <td> <p>60 %</p> </td> </tr> <tr> <td>Cuivre</td> <td> <p>0,15 mg</p> </td> <td> <p>15 %</p> </td> </tr> <tr> <td>S&eacute;l&eacute;nium</td> <td> <p>33 &mu;g</p> </td> <td> <p>60 %</p> </td> </tr> <tr> <td>Chrome</td> <td> <p>24 &mu;g</p> </td> <td> <p>60 %</p> </td> </tr> <tr> <td>Vitamine B1</td> <td> <p>1,1 mg</p> </td> <td> <p>100 %</p> </td> </tr> <tr> <td>Vitamine B2</td> <td> <p>1,4 mg</p> </td> <td> <p>100 %</p> </td> </tr> <tr> <td>Vitamine B3</td> <td> <p>16 mg</p> </td> <td> <p>100 %</p> </td> </tr> <tr> <td>Vitamine B5</td> <td> <p>6 mg</p> </td> <td> <p>100 %</p> </td> </tr> <tr> <td>Vitamine B6</td> <td> <p>1,4 mg</p> </td> <td> <p>100 %</p> </td> </tr> <tr> <td>Vitamine B9 m&eacute;thyl&eacute;e&nbsp;</td> <td> <p>200 &mu;g</p> </td> <td> <p>100 %</p> </td> </tr> </tbody> </table> </figure> </div> </div> </div> <div> <h5>Ingrediëntenlijst:</h5> <p><p>Extracten van salie (<em>Salvia officinalis </em>L.) en hop (<em>Humulus lupulus </em>L.), magnesiumbisglycinaat, GABA (gamma-aminoboterzuur), magnesiumoxide, zinkgluconaat, vitamine B1 (thiaminehydrochloride), B2 (riboflavine), B3 (nicotinamide), B5 (calcium-D-pantothenaat), B6 (pyridoxinehydrochloride) en B9 (calcium-L-methylfolaat), antiklontermiddel: magnesiumzouten van vetzuren; natriumseleniet, chroomchloride, kopergluconaat. Capsule: <strong><em>vis</em></strong>gelatine.</p> <p><span><em>Plantenextracten van EU-oorsprong.</em></span></p></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTips\"> <button type=\"button\" > <span>Gebruiks-/Conserveringsadvies:</span> </button> </h2> <div id=\"tips\"> <div> <div> <div> <p><p><strong>2 capsules per dag, tijdens het avondeten.</strong></p> <p>Buiten het bereik van kinderen en droog bewaren.</p></p> </div> </div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div> <div> <div> <h3>Ons advies op het gebied van Actieve Cel",
+  "natuurlijke-weerstand/ergy-d-plus": "<h1>ERGY D Plus</h1> </div> <div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"0UKtKqXeOgkukX1EHYtg\" role=\"region\"> <div> <div> <!--[if BLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div> <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/5646/conversions/ERGY-D-Plus+Flacon-11-25-nl-square-1000.webp\" loading=\"lazy\" > </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div></div> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> </div> </div> </div> </div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"FUf49lHhNwpY2N6zrb07\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div> <div> <div> <h1>ERGY D Plus</h1> <div><p>Voedingssupplement op basis van vitamine D<sub>3</sub> in een concentraat van 800 IE.</p> <ul> <li><strong>Immuniteit</strong></li> <li><strong>Behoud van een goed beendergestel (senioren, menopauze)</strong></li> <li><strong>Grotere behoefte aan vitamine D</strong></li> </ul></div> <div> <div> <span><i ></i></span> </div> <div> <p><strong>1 tot 2 druppels per dag.</strong></p> </div> </div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;],&quot;dispatches&quot;:[{&quot;name&quot;:&quot;conditioningIdHasChanged&quot;,&quot;params&quot;:[127]},{&quot;name&quot;:&quot;viewItem&quot;,&quot;params&quot;:{&quot;id&quot;:&quot;3932605&quot;,&quot;event_id&quot;:&quot;view_product.6b226210855dc&quot;,&quot;name&quot;:&quot;ERGY D Plus 15 ml&quot;,&quot;url&quot;:&quot;https:\\/\\/www.nutergia.com\\/nl\\/nl\\/onze-voedingssupplementen\\/natuurlijke-weerstand\\/ergy-d-plus?format=15 ml&quot;,&quot;image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6701\\/conversions\\/ERGY-D-Plus+Flacon-11-25-nl-square.webp&quot;,&quot;png_image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6701\\/conversions\\/ERGY-D-Plus+Flacon-11-25-nl-png.png&quot;,&quot;brand&quot;:&quot;nutergia&quot;,&quot;region&quot;:&quot;benelux&quot;,&quot;item_id&quot;:&quot;3932605&quot;,&quot;item_category&quot;:&quot;Natuurlijke weerstand&quot;,&quot;price&quot;:19.9,&quot;total_value&quot;:&quot;19.90&quot;,&quot;currency&quot;:&quot;EUR&quot;,&quot;qty&quot;:&quot;1&quot;}}]}\" wire:id=\"G9vCjb7nMnZ1yqdhHbhV\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div> <div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <label for=\"conditioning-single\">Format</label> <input id=\"conditioning-single\" disabled value=\"15 ml\" > <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div > <div> <label for=\"qty-input\">Hoeveelheid</label> <div role=\"group\"> <button type=\"button\" wire:click=\"decrement\" disabled > <i></i> </button> <input id=\"qty-input\" type=\"text\" wire:model.live=\"qty\" readonly value=\"1\"> <button type=\"button\" wire:click=\"increment\" > <i></i> </button> </div> </div> </div> <!--[if ENDBLOCK]><![endif]--> </div> </div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <span> <span>19,<span>90</span></span> <span>€</span> </span> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <p><i></i> Op voorraad </p> <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> </div> <div> <!--[if BLOCK]><![endif]--> <button wire:click=\"addToCart\" > In winkelmandje </button> <!--[if ENDBLOCK]><![endif]--> </div> </div> </div> <div role=\"status\" id=\"cart-notification-status\"></div> </div> <div> <a href=\"#\" ><i></i> <span>Aan mijn favorieten toevoegen</span></a> <p> <span><i></i></span> <a target=\"_blank\" href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/natuurlijke-weerstand/ergy-d-plus\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://twitter.com/intent/tweet?text=ERGY+D+Plus+-+&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/natuurlijke-weerstand/ergy-d-plus\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://www.linkedin.com/sharing/share-offsite?mini=true&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/natuurlijke-weerstand/ergy-d-plus&amp;title=ERGY+D+Plus+-+&amp;summary=Extra+linkedin+summary+can+be+passed+here\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://wa.me/?text=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/natuurlijke-weerstand/ergy-d-plus\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> </p> </div> </div> <div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div id=\"productAccordion\"> <div> <h2 id=\"flush-headingOne\"> <button type=\"button\" > <span>Beschrijving</span> </button> </h2> <div id=\"description\" > <div> <p><p>ERGY D Plus is een formule die bijzonder rijk is aan vitamine D<sub>3</sub>: 1 druppel van <strong>ERGY D Plus</strong> is goed voor <strong>800 IE (20 &micro;g)</strong> vitamine D<sub>3</sub>, die bijdraagt tot de normale werking van het immuunsysteem en tot het behoud van een goed beendergestel. Dankzij deze concentratie kan de toediening van supplementen aan ieders behoefte worden aangepast.</p> <p>De vitamine D in ERGY D Plus is afkomstig van lanoline, een natuurlijk bestanddeel van wol. Na extractie wordt de lanoline aan uv B-stralen blootgesteld, waarna ze vitamine D<sub>3</sub> produceert, net zoals onze huid bij contact met de zon.</p> <p>ERGY D Plus is samengesteld op basis van oliezuurrijke zonnebloemolie, eerste koude persing uit de biologische landbouw. Deze olie wordt tegen oxidatie beschermd door toevoeging van vitamine E.</p> <p><strong>Zonder kleurstoffen, conserveermiddelen en allergenen.</strong></p></p> <h6>Wanneer is het product aanbevolen?</h6> <p><p>ERGY D Plus is in het bijzonder geschikt in geval van een grotere behoefte aan vitamine D.&nbsp;<br />Vitamine D kan worden aanbevolen om de immuniteit te ondersteunen tijdens risicoperiodes (winter, pollenseizoen&hellip;) en in geval van broze botten en/of spieren (menopauze, senioren, sporters), aangezien ze bijdraagt tot het behoud van een normaal beendergestel en een normale spierfunctie.</p></p> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTwo\"> <button type=\"button\" > <span>Samenstelling</span> </button> </h2> <div id=\"composition\"> <div> <div> <div> <div> <div id=\"compositionTable\"> <p>1&nbsp;druppel van&nbsp;<strong>ERGY D Plus</strong>&nbsp;is&nbsp;goed voor&nbsp;<strong>800 IE (20 &micro;g)</strong>&nbsp;vitamine&nbsp;D<sub>3</sub>.</p> </div> </div> </div> <div> <h5>Ingrediëntenlijst:</h5> <p><div>Koolzaadolie van de eerste persing (<em>Brassica napus</em> L.) [UE oorsprong], vitamine D<sub>3</sub> (cholecalciferol), antioxidant: tocoferolrijk extracten.</div></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTips\"> <button type=\"button\" > <span>Gebruiks-/Conserveringsadvies:</span> </button> </h2> <div id=\"tips\"> <div> <div> <div> <img src=\"https://nutergia.ams3.digitaloceanspaces.com/develop/204/61791d27d0424\" > </div> <div> <p><ul> <li><strong>1 &agrave; 2 druppels per dag.</strong></li> </ul> <p>Voor volwassenen en kinderen vanaf 10 jaar.</p> <p><span>1 flesje = 340 druppels</span></p> <p>Buiten het bereik van kinderen bewaren, op een droge plaats, bij een temperatuur onder de 25 &deg;C.</p></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingPrecautions\"> <button type=\"button\" > <span>Voorzorgen bij gebruik</span> </button> </h2> <div id=\"precautions\" > <div> <div> <div> <i></i> </div> <div> <div><p>ERGY D Plus wordt afgeraden voor kinderen jonger dan 10 jaar. Geef voor hen de voorkeur aan ERGY D.<br />Het advies van een gezondheidsprofessional is aanbevolen voor zwangere of lacterende vrouwen.</p></div> </div> </div> <div> <p>Het product is geen vervanging van een gevarieerde en evenwichtige voeding en een gezonde levensstijl. De aanbevolen dagelijkse hoeveelheid niet overschrijden.</p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingDidYouKnow\"> <button type=\"button\" > <span>Vitamine D</span> </button> </h2> <div id=\"didYouKnow\" > <div> <p>Onder de term vitamine D vallen in werkelijkheid meerdere moleculen die van sterolen zijn afgeleid (cholesterolfamilie):</p> <ul> <li><strong>vitamine D2 of ergocalciferol</strong>, van plantaardige oorsprong</li> <li><strong>vitamine D<sub>3</sub> of cholecalciferol</strong> van dierlijke en endogene oorsprong (geproduceerd door het lichaam).</li> </ul> <p>De huid maakt immers van nature vitamine D<sub>3</sub> aan onder invloed van de uv B-stralen van de zon op basis van een derivaat van cholesterol.</p> <p>ERGY D Plus (800IE) en ERGY D (200IE) bevatten vitamine D in de vorm van vitamine D<sub>3</sub>.</p> </div> </div> </div> </div> </div> </div> <div> <div> <div> <div> <div> <h3>Ons advies op het gebied van Actieve Cel",
+  "evenwichtige-spijsvertering/ergyprotect-confort": "<h1>ERGYPROTECT® confort</h1> </div> <div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"GABZLkcxSNlivx3DMSx7\" role=\"region\"> <div> <div> <!--[if BLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div> <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/6085/conversions/ERGYPROTECT-CONFORT-01-26-square-1000.webp\" loading=\"lazy\" > </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div></div> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> </div> </div> </div> </div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"nM3jt3i4AytZzQsgIOV2\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div> <div> <div> <h1>ERGYPROTECT® confort</h1> <div><p>Voedingssupplement op basis van glutamine, citroenmelisse, kamille, quercetine, vitaminen B2 en B3.</p> <ul> <li><strong>Darmcomfort</strong></li> <li><strong>Behoud van gezond slijmvlies</strong></li> </ul></div> <div> <div> <span><i ></i></span> </div> <div> <p><strong>2 tot 4 capsules per dag.</strong></p> </div> </div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;],&quot;dispatches&quot;:[{&quot;name&quot;:&quot;conditioningIdHasChanged&quot;,&quot;params&quot;:[200]},{&quot;name&quot;:&quot;viewItem&quot;,&quot;params&quot;:{&quot;id&quot;:&quot;4929402&quot;,&quot;event_id&quot;:&quot;view_product.6b226200ab87b&quot;,&quot;name&quot;:&quot;ERGYPROTECT\\u00ae confort 60 capsules&quot;,&quot;url&quot;:&quot;https:\\/\\/www.nutergia.com\\/nl\\/nl\\/onze-voedingssupplementen\\/evenwichtige-spijsvertering\\/ergyprotect-confort?format=60 capsules&quot;,&quot;image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6737\\/conversions\\/ERGYPROTECT-CONFORT-01-26-square.webp&quot;,&quot;png_image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6737\\/conversions\\/ERGYPROTECT-CONFORT-01-26-png.png&quot;,&quot;brand&quot;:&quot;nutergia&quot;,&quot;region&quot;:&quot;benelux&quot;,&quot;item_id&quot;:&quot;4929402&quot;,&quot;item_category&quot;:&quot;Evenwichtige spijsvertering&quot;,&quot;price&quot;:21.9,&quot;total_value&quot;:&quot;21.90&quot;,&quot;currency&quot;:&quot;EUR&quot;,&quot;qty&quot;:&quot;1&quot;}}]}\" wire:id=\"UXn7pRu8Gg8XxGxio2ZA\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div> <div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <label for=\"conditioning-single\">Format</label> <input id=\"conditioning-single\" disabled value=\"60 capsules\" > <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div > <div> <label for=\"qty-input\">Hoeveelheid</label> <div role=\"group\"> <button type=\"button\" wire:click=\"decrement\" disabled > <i></i> </button> <input id=\"qty-input\" type=\"text\" wire:model.live=\"qty\" readonly value=\"1\"> <button type=\"button\" wire:click=\"increment\" > <i></i> </button> </div> </div> </div> <!--[if ENDBLOCK]><![endif]--> </div> </div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <span> <span>21,<span>90</span></span> <span>€</span> </span> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <p><i></i> Op voorraad </p> <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> </div> <div> <!--[if BLOCK]><![endif]--> <button wire:click=\"addToCart\" > In winkelmandje </button> <!--[if ENDBLOCK]><![endif]--> </div> </div> </div> <div role=\"status\" id=\"cart-notification-status\"></div> </div> <div> <a href=\"#\" ><i></i> <span>Aan mijn favorieten toevoegen</span></a> <p> <span><i></i></span> <a target=\"_blank\" href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/evenwichtige-spijsvertering/ergyprotect-confort\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://twitter.com/intent/tweet?text=ERGYPROTECT%C2%AE+confort+-+&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/evenwichtige-spijsvertering/ergyprotect-confort\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://www.linkedin.com/sharing/share-offsite?mini=true&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/evenwichtige-spijsvertering/ergyprotect-confort&amp;title=ERGYPROTECT%C2%AE+confort+-+&amp;summary=Extra+linkedin+summary+can+be+passed+here\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://wa.me/?text=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/evenwichtige-spijsvertering/ergyprotect-confort\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> </p> </div> </div> <div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div id=\"productAccordion\"> <div> <h2 id=\"flush-headingOne\"> <button type=\"button\" > <span>Beschrijving</span> </button> </h2> <div id=\"description\" > <div> <p><p><strong>ERGYPROTECT&reg; confort </strong>combineert <strong>glutamine</strong> met <strong>vitamine B2,</strong> die bijdraagt tot de bescherming van de cellen tegen oxidatieve stress en <strong>vitamine B3</strong> tot het behoud van gezonde slijmvliezen, waaronder het darmslijmvlies.&nbsp;</p> <p><strong>Citroenmelisse</strong> draagt bij tot een normale darmfunctie en tot spijsverteringscomfort. De formule wordt aangevuld door <strong>quercetine, kurkuma</strong> en <strong>kamille</strong>.<br />Aanbevolen in combinatie met ERGYPHILUS<sup>&reg;</sup> confort.</p> <p><strong>Zonder gluten en lactose, zonder conserveermiddelen.</strong></p> <p>ERGYPROTECT&reg; confort voldoet aan het Sport Protect label:<br /><a href=\"http://www.sport-protect.org/\"><img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/373/logo-sport-protect.png\" /></a>&nbsp;<em><sub>De antidopinggarantie door een derde en onafhankelijke instantie.<br />Conform de norm NF EN 17444.<br /></sub></em><a href=\"http://www.sport-protect.org\">www.sport-protect.org</a></p></p> <h6>Wanneer is het product aanbevolen?</h6> <p><p>ERGYPROTECT&reg; Confort kan worden aanbevolen voor het spijsverteringscomfort, onder meer in geval van stress, en voor het behoud van normale slijmvliezen (waaronder het darmslijmvlies), in het bijzonder in geval van voedselintoleranties.<br />Aarzel niet om het advies van een gezondheidsprofessional te vragen.</p></p> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTwo\"> <button type=\"button\" > <span>Samenstelling</span> </button> </h2> <div id=\"composition\"> <div> <div> <div> <div> <div id=\"compositionTable\"> <figure> <table> <thead> <tr> <th>&nbsp;</th> <th>Per 4 capsules</th> <th>Referentie-Innames</th> </tr> </thead> <tbody> <tr> <td>L-glutamine</td> <td> <p>100&nbsp;mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Extracten van:</td> <td> <p>&nbsp;</p> </td> <td> <p>&nbsp;</p> </td> </tr> <tr> <td>Melisse</td> <td> <p>160&nbsp;mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Kamille</td> <td> <p>160&nbsp;mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Kurkuma</td> <td> <p>120&nbsp;mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>&nbsp;waarvan kurkumino&iuml;den</td> <td> <p>42mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>&nbsp;waarvan curcumine</td> <td> <p>19 mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Quercetine</td> <td> <p>120 mg</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>Vitamine&nbsp;B2</td> <td> <p>0,84&nbsp;mg</p> </td> <td> <p>60%</p> </td> </tr> <tr> <td>Vitamine B3</td> <td> <p>9,6 mg</p> </td> <td> <p>60%</p> </td> </tr> </tbody> </table> </figure> </div> </div> </div> <div> <h5>Ingrediëntenlijst:</h5> <p><div> <p>L-glutamine, extracten van melisse (<em>Melissa officinalis </em>L.), kamille (<em>Matricaria chamomilla </em>L.) en kurkuma (<em>Curcuma longa </em>L.), antiklontermiddelen: dicalciumfosfaat, magnesiumzouten van vetzuren; quercetine, vitaminen B2 (riboflavine) en B3 (nicotinamide). Capsule: visgelatine, kleurstof: ijzeroxiden en &ndash;hydroxiden.</p> </div> <div> <p><span><em>Extracten van EU en niet-EU oorsprong.</em></span></p> <p>&nbsp;</p> </div></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTips\"> <button type=\"button\" > <span>Gebruiks-/Conserveringsadvies:</span> </button> </h2> <div id=\"tips\"> <div> <div> <div> <img src=\"https://nutergia.ams3.digitaloceanspaces.com/develop/243/617944c98b810\" > </div> <div> <p><div><strong>2 tot 4 capsules per dag,</strong> tijdens de maaltijden.</div> <div>&nbsp;</div> <div>Buiten het bereik van kinderen bewaren, op een droge plaats, bij een temperatuur onder de 25 &deg;C.</div></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingPrecautions\"> <button type=\"button\" > <span>Voorzorgen bij gebruik</span> </button> </h2> <div id=\"precautions\" > <div> <div> <div> <i></i> </div> <div> <div><p>Alleen voor volwassenen.</p> <p>Niet gebruiken bij zwangerschap of bij het geven van borstvoeding (kurkuma) of bij bekende kruisallergie&euml;n, vooral voor planten uit de familie van de Asteraceae (kamille). Niet combineren met andere producten die kurkuma bevatten. Niet gebruiken bij gelijktijdig gebruik van medicijnen (kamille, kurkuma) en bij lever- of galwegziekten (kurkuma).</p></div> </div> </div> <div> <p>Het product is geen vervanging van een gevarieerde en evenwichtige voeding en een gezonde levensstijl. <br />De aanbevolen dagelijkse hoeveelheid niet overschrijden.</p> </div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div> <div> <div> <h3>Ons advies op het gebied van Actieve Cel",
+  "sport/ergysport-regen": "<h1>ERGYSPORT REGEN'</h1> </div> <div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"Hbgce5fdAHL4SsX4Oe0M\" role=\"region\"> <div> <div> <!--[if BLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div> <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/4091/conversions/ERGYSPORT-REGEN-Citron-[10cm-RVB]-10-23-square-1000.webp\" loading=\"lazy\" > </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div></div> </div> <!--[if BLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div> <button type=\"button\" wire:click=\"showConditioning(651)\" > <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/6967/conversions/ERGYSPORT-REGEN-Citron-[10cm-RVB]-10-23-square.webp\" > <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> </button> </div> <div> <button type=\"button\" wire:click=\"showConditioning(652)\" > <img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/6968/conversions/ERGYSPORT-REGEN-Exotique-[10cm-RVB]-10-23-square.webp\" > <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> </button> </div> <!--[if ENDBLOCK]><![endif]--> </div> <!--[if ENDBLOCK]><![endif]--> </div> </div> </div> </div> <div> <div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;]}\" wire:id=\"TOUQKzuuysVsWpN9hDqi\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div> <div> <div> <h1>ERGYSPORT REGEN'</h1> <div><p>ERGYSPORT REGEN&rsquo;, d&eacute; complete recuperatiedrank.</p> <ul> <li><strong>Recuperatiedrank</strong></li> <li><strong>Vult de voorraden koolhydraten, mineralen en vitaminen weer aan</strong></li> <li><strong>Aanvoer van BCAA&rsquo;s</strong></li> <li><strong>Om weer in een goede vorm te komen</strong></li> <li><strong>Optimale spijsverteringstolerantie</strong></li> </ul></div> <div> <div> <span><i ></i></span> </div> <div> <p><strong>2 doses (30 g) op in 500 ml water</strong></p> </div> </div> <div wire:snapshot=\"\" wire:effects=\"{&quot;url&quot;:{&quot;conditionement&quot;:{&quot;as&quot;:&quot;format&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;conditioningIdHasChanged&quot;],&quot;dispatches&quot;:[{&quot;name&quot;:&quot;conditioningIdHasChanged&quot;,&quot;params&quot;:[651]},{&quot;name&quot;:&quot;viewItem&quot;,&quot;params&quot;:{&quot;id&quot;:&quot;2486231&quot;,&quot;event_id&quot;:&quot;view_product.6b2262276d1b3&quot;,&quot;name&quot;:&quot;ERGYSPORT REGEN&#039; Citroen 450 g&quot;,&quot;url&quot;:&quot;https:\\/\\/www.nutergia.com\\/nl\\/nl\\/onze-voedingssupplementen\\/sport\\/ergysport-regen?format=Citroen 450 g&quot;,&quot;image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6967\\/conversions\\/ERGYSPORT-REGEN-Citron-[10cm-RVB]-10-23-square.webp&quot;,&quot;png_image_url&quot;:&quot;https:\\/\\/nutergia.ams3.digitaloceanspaces.com\\/production\\/6967\\/conversions\\/ERGYSPORT-REGEN-Citron-[10cm-RVB]-10-23-png.png&quot;,&quot;brand&quot;:&quot;ergysport&quot;,&quot;region&quot;:&quot;benelux&quot;,&quot;item_id&quot;:&quot;2486231&quot;,&quot;item_category&quot;:&quot;Sport&quot;,&quot;price&quot;:22.9,&quot;total_value&quot;:&quot;22.90&quot;,&quot;currency&quot;:&quot;EUR&quot;,&quot;qty&quot;:&quot;1&quot;}}]}\" wire:id=\"FBxAMGt5mFPhkJLpG0gq\"> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <div> <div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <label for=\"conditioning-select\">Format</label> <select id=\"conditioning-select\" wire:model.live=\"conditioningId\"> <!--[if BLOCK]><![endif]--> <option value=\"651\">Citroen 450 g</option> <option value=\"652\">Exotische 450 g</option> <!--[if ENDBLOCK]><![endif]--> </select> <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <div> <!--[if BLOCK]><![endif]--> <div > <div> <label for=\"qty-input\">Hoeveelheid</label> <div role=\"group\"> <button type=\"button\" wire:click=\"decrement\" disabled > <i></i> </button> <input id=\"qty-input\" type=\"text\" wire:model.live=\"qty\" readonly value=\"1\"> <button type=\"button\" wire:click=\"increment\" > <i></i> </button> </div> </div> </div> <!--[if ENDBLOCK]><![endif]--> </div> </div> <div> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <span> <span>22,<span>90</span></span> <span>€</span> </span> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <!--[if BLOCK]><![endif]--> <p><i></i> Op voorraad </p> <!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--> <!--[if ENDBLOCK]><![endif]--> </div> <div> <!--[if BLOCK]><![endif]--> <button wire:click=\"addToCart\" > In winkelmandje </button> <!--[if ENDBLOCK]><![endif]--> </div> </div> </div> <div role=\"status\" id=\"cart-notification-status\"></div> </div> <div> <a href=\"#\" ><i></i> <span>Aan mijn favorieten toevoegen</span></a> <p> <span><i></i></span> <a target=\"_blank\" href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/sport/ergysport-regen\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://twitter.com/intent/tweet?text=ERGYSPORT+REGEN%27+-+&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/sport/ergysport-regen\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://www.linkedin.com/sharing/share-offsite?mini=true&amp;url=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/sport/ergysport-regen&amp;title=ERGYSPORT+REGEN%27+-+&amp;summary=Extra+linkedin+summary+can+be+passed+here\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> <a target=\"_blank\" href=\"https://wa.me/?text=https://www.nutergia.com/nl/nl/onze-voedingssupplementen/sport/ergysport-regen\" rel=\"noopener noreferrer\"> <span> <i></i> <i></i> </span> </a> </p> </div> </div> <div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div id=\"productAccordion\"> <div> <h2 id=\"flush-headingOne\"> <button type=\"button\" > <span>Beschrijving</span> </button> </h2> <div id=\"description\" > <div> <p><h3>Welke drank is geschikt voor recuperatie na het sporten?</h3> <p>ERGYSPORT REGEN' is d&eacute; ideale drank voor een optimale recuperatie en om in alle nutritionele behoeften te voorzien na een fysieke inspanning.</p> <p>De drank maakt het mogelijk om de voorraden glycogenen, vitaminen en mineralen aan te vullen, waaronder magnesium dat bijdraagt aan het verminderen van vermoeidheid en deelneemt aan het in stand houden van een normale spierfunctie. Deze recuperatiedrank kan worden geconsumeerd na alle soorten fysieke inspanning.<br />Aangezien het product verrijkt is met glutamine is het interessant voor regelmatige sporters.<br /><br />Deze wetenschappelijk geformuleerde drank maakt het mogelijk om:<br />&bull; de productie van zuren tijdens de inspanning te verminderen (dankzij ontzurende zouten; citraten, carbonaten)<br />&bull; een goede spierfunctie (met de aanvoer van magnesium)<br />&bull; oxidatieve stress tegen te gaan (met vitamine B2, B6 en B9)<br /><br />Dankzij de neutrale pH-waarde en de zoete smaken wordt ERGYSPORT REGEN' optimaal door het spijsverteringsstelsel verdragen, zelfs in periodes van recuperatie!</p> <h3>Welke ingredi&euml;nten helpen bij de recuperatie na een inspanning?</h3> <ul> <li><strong>Koolhydraten</strong><br />Hoe verrassend het ook kan lijken, spelen koolhydraten een belangrijke rol na de inspanning. Dankzij de inname van een koolhydraatrijke recuperatiedrank verkeert u na het sporten in een betere gezondheid. De aanvoer van koolhydraten van hoge kwaliteit na een spierinspanning versnelt en verhoogt het herstel van glycogeen.</li> <li><strong>Ontzurende zouten</strong><br />Als we de ingredi&euml;ntenlijst van dichtbij bekijken, kunnen we inzoomen op de zouten die worden gecombineerd met de mineralen (magnesium, natrium, ...). Bepaalde zouten zoals citraten, carbonaten, bicarbonaten ... hebben een ontzurend vermogen dat het lichaam zal helpen om de zuren te bestrijden die tijdens de inspanning werden aangemaakt. Deze ontzurende zouten zijn belangrijk voor het lichaam na een fysieke inspanning.&nbsp;</li> <li><strong>Mineralen en oligo-elementen</strong><br />Een synergetische suppletie met mineralen in ontzurende vorm (citraten, carbonaten) en oligo-elementen (zink, natrium, kalium, chloor, magnesium, calcium, molybdeen, mangaan, koper, selenium) verlaagt het risico op tekorten. Veel mineralen hebben ook interessante antioxiderende eigenschappen in het geval van een sportbeoefening waarbij de oxiderende werking groter is.</li> <li><strong>Vertakte aminozuren (BCAA&rsquo;s of branched-chain amino acids)</strong></li> <li><strong>Glutamine</strong></li> </ul> <p>ERGYSPORT REGEN' voldoet aan het Sport Protect label:<br /><a href=\"http://www.sport-protect.org/\"><img src=\"https://nutergia.ams3.digitaloceanspaces.com/production/373/logo-sport-protect.png\" /></a>&nbsp;<em><sub>De antidopinggarantie door een derde en onafhankelijke instantie.<br />Conform de norm NF EN 17444.<br /></sub></em><a href=\"http://www.sport-protect.org\">www.sport-protect.org</a></p></p> <h6>Wanneer is het product aanbevolen?</h6> <p><h3>Wanneer neemt u een recuperatiedrank voor sporters in om de voordelen ervan te ervaren?</h3> <p>Voor een optimale werking van een recuperatiedrank dient deze binnen een half uur na de inspanning te worden geconsumeerd. De drank kan tot 4 uur na de sportactiviteit gunstige effecten hebben. Na deze termijn verminderen de voordelen.</p> <h3>Wat kunt u het beste drinken na een duursport, bier of een eiwitrijke drank?</h3> <p>Vlak na een inspanning zijn uw lichaam en spijsverteringsstelsel nog kwetsbaar. We raden u dan ook liever aan om een eiwitrijke drank te drinken die speciaal bedoeld is voor een goede recuperatie.</p> <p>Bier is namelijk niet de beste drank voor de recuperatie na een duursport. Bier bevat alcohol die diuretisch werkt, wat betekent dat het de urineproductie verhoogt. Dit kan leiden tot uitdroging en dat is contraproductief na een fysieke inspanning.</p> <p>Een recuperatiedrank vormt daarentegen een uitstekende bron van eiwitten, die essentieel zijn voor de spierrecuperatie. Een recuperatiedrank bevat ook koolhydraten, die kunnen helpen om de energiereserves weer aan te vullen.</p> <p>Een aantal voordelen van eiwitrijke dranken na een duursport zijn:</p> <ul> <li>Ze helpen bij het herstel van de spierweefsels die door de sportbeoefening beschadigd zijn geraakt.</li> <li>Ze bevorderen de spiergroei.</li> <li>Ze kunnen helpen om vermoeidheid en spierpijn te verminderen.</li> </ul> <p>Als u ervoor kiest om bier te drinken na een duursport, is het belangrijk om dit met mate te doen en altijd na een goed geformuleerde recuperatiedrank (deze moet ten minste eiwitten, koolhydraten, vitaminen en glutamine bevatten). Een of twee biertjes hoeven geen gevaar te vormen, maar te veel alcohol kan uw recuperatie schaden.</p></p> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTwo\"> <button type=\"button\" > <span>Samenstelling</span> </button> </h2> <div id=\"composition\"> <div> <div> <div> <div> <div id=\"compositionTable\"> <table> <tbody> <tr> <td width=\"169\">&nbsp;</td> <td width=\"136\"><span>Citroen</span></td> <td width=\"159\"><strong>Exotische vruchten</strong></td> </tr> <tr> <td width=\"169\">Energie</td> <td width=\"136\">468 kJ / 110 kcal</td> <td width=\"159\">464 kJ / 109 kcal</td> </tr> <tr> <td width=\"169\">Vetstoffen<br />&nbsp; &nbsp; waarvan verzadigde vetzuren</td> <td width=\"136\">0,3 g<br />0 g</td> <td width=\"159\">0,3 g 0 g</td> </tr> <tr> <td width=\"169\">Koolhydraten<br />&nbsp; &nbsp; waarvan suikers</td> <td width=\"136\">21 g<br />14 g</td> <td width=\"159\">21 g 15 g</td> </tr> <tr> <td width=\"169\">Eiwitten</td> <td width=\"136\">6 g</td> <td width=\"159\">6 g</td> </tr> <tr> <td width=\"169\">Zout</td> <td width=\"136\">0,6 g</td> <td width=\"159\">0,59 g</td> </tr> <tr> <td width=\"169\">Natrium</td> <td width=\"136\">240 mg</td> <td width=\"159\">237 mg</td> </tr> <tr> <td width=\"169\">BCAA's</td> <td width=\"136\">1380 mg</td> <td width=\"159\">1449 mg</td> </tr> <tr> <td width=\"169\">Glutamine</td> <td width=\"136\">150 mg</td> <td width=\"159\">147 mg</td> </tr> <tr> <td width=\"169\">Kalium</td> <td width=\"136\">120 mg (6% RI*)</td> <td width=\"159\">116 mg (6% RI*)</td> </tr> <tr> <td width=\"169\">Taurine</td> <td width=\"136\">60 mg</td> <td width=\"159\">59 mg</td> </tr> <tr> <td width=\"169\">Calcium</td> <td width=\"136\">128 mg (16% RI*)</td> <td width=\"159\">125 mg (16% RI*)</td> </tr> <tr> <td width=\"169\">Magnesium</td> <td width=\"136\">151 mg (40% RI*)</td> <td width=\"159\">88 mg (23% RI*)</td> </tr> <tr> <td width=\"169\">Fosfor</td> <td width=\"136\">53,2 mg (7% RI*)</td> <td width=\"159\">46 mg (7% RI*)</td> </tr> <tr> <td width=\"169\">Zink</td> <td width=\"136\">3,1 mg (30% RI*)</td> <td width=\"159\">3,1 mg (30% RI*)</td> </tr> <tr> <td width=\"169\">Ijzer</td> <td width=\"136\">0,9 mg (6% RI*)</td> <td width=\"159\">0,9 mg (6% RI*)</td> </tr> <tr> <td>Mangaan</td> <td>0,36 mg (18% RI*)</td> <td>0,33 mg (16% RI*)</td> </tr> <tr> <td width=\"169\">Koper</td> <td width=\"136\">0,18 mg (18% RI*)</td> <td width=\"159\">0,18 mg (18% RI*)</td> </tr> <tr> <td width=\"169\">Molybdeen</td> <td width=\"136\">22,5 &micro;g (45% RI*)</td> <td width=\"159\">22,5 &micro;g (45% RI*)</td> </tr> <tr> <td width=\"169\">Selenium</td> <td width=\"136\">10,6 &micro;g (19% RI*)</td> <td width=\"159\">11 &micro;g (19% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine B1</td> <td width=\"136\">0,33 mg (30% RI*)</td> <td width=\"159\">0,3 mg (30% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine B2</td> <td width=\"136\">0,45 mg (32% RI*)</td> <td width=\"159\">0,5 mg (32% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine B6</td> <td width=\"136\">0,42 mg (30% RI*)</td> <td width=\"159\">0,4 mg (30% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine B9</td> <td width=\"136\">60 &micro;g (30% RI*)</td> <td width=\"159\">60 &micro;g (30% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine B12</td> <td width=\"136\">0,75 &micro;g (30% RI*)</td> <td width=\"159\">0,8 &micro;g (30% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine A</td> <td width=\"136\">240 &micro;g (30% RI*)</td> <td width=\"159\">240 &micro;g (30% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine C</td> <td width=\"136\">88,6 mg (110% RI*)</td> <td width=\"159\">72 mg (90% RI*)</td> </tr> <tr> <td width=\"169\">Vitamine E</td> <td width=\"136\">3,6 mg (30% RI*)</td> <td width=\"159\">3,6 mg (30% RI*)</td> </tr> <tr> <td colspan=\"3\"><span><em>*Referentie-lnnames</em></span></td> </tr> </tbody> </table> <p><br /><br /></p> </div> </div> </div> <div> <h5>Ingrediëntenlijst:</h5> <p><p><strong>Citroen:</strong><br />Dextrose, melkwei-eiwitten (melk) (emulgator: sojalecithine), maltodextrine, fructose, stoffen voor de aanvoer van mineralen (natrium-, calcium- en kaliumcitraat, magnesiumcarbonaat, natriumbicarbonaat, zinkgluconaat, ijzer-, mangaan- en kopersulfaat, natriummolybdaat en -seleniet), aroma&rsquo;s, verdikkingsmiddel: natriumalginaat (zuurteregelaars: natriumdifosfaat en calciumdifosfaat en -sulfaat); vitaminen (A, C, E, B1, B2, B6, B9, B12), L-glutamine, zout, taurine.</p> <p><strong>Exotische vruchten:</strong><br />Dextrose, melkwei-eiwitten (melk) (emulgator: sojalecithine), maltodextrine, fructose, stoffen voor de aanvoer van mineralen (natrium-, calcium- en kaliumcitraat, magnesiumcarbonaat, natriumbicarbonaat, zinkgluconaat, ijzer-, mangaan- en kopersulfaat, natriummolybdaat en -seleniet), verdikkingsmiddel: natriumalginaat (zuurteregelaars: natriumdifosfaat en calciumdifosfaat en -sulfaat); aroma&rsquo;s, vitaminen (A, C, E, B1, B2, B6, B9, B12), L-glutamine, zout, rodebietensappoeder, kleurstof: b&egrave;tacaroteen; taurine.</p></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingTips\"> <button type=\"button\" > <span>Gebruiks-/Conserveringsadvies:</span> </button> </h2> <div id=\"tips\"> <div> <div> <div> <p><p>Los na een fysieke inspanning <strong>2 doses (30 g) op in 500 ml water.</strong><br />Als u een sport beoefent waarbij een inspanning van meer dan 4 uur nodig is, kunt u ERGYSPORT REGEN' gebruiken als inspanningsdrank vanaf het 4e uur, en de aanvoer van koolhydraten aanvullen met repen of vruchtenmoes.</p> <p>Om te drinken in de 30 minuten die volgen op de inspanning.<br />Bij intensieve inspanning, nogmaals innemen v&oacute;&oacute;r het slapengaan.</p> <p>Het gunstige effect wordt verkregen door een totale inname van koolhydraten uit alle bronnen van 4 g per kg lichaamsgewicht in verdeelde doses gedurende de eerste 4 uur na deze inspanning en niet later dan 6 uur erna.</p> <p>Na bereiding snel verbruiken.</p> <p>Buiten het bereik van kinderen bewaren, op een koele en droge plaats.</p></p> </div> </div> </div> </div> </div> </div> <div> <div> <h2 id=\"flush-headingPrecautions\"> <button type=\"button\" > <span>Voorzorgen bij gebruik</span> </button> </h2> <div id=\"precautions\" > <div> <div> <p>Het product is geen vervanging van een gevarieerde en evenwichtige voeding en een gezonde levenswijze.<br />De aanbevolen dagelijkse hoeveelheid niet overschrijden.&nbsp;</p> </div> </div> </div> </div> </div> </div> </div> </div> <div> <div> <div> <div> <div> <h3>Ons advies op het gebied van Actieve Cel"
+ }
+}

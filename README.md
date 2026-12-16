@@ -32,6 +32,15 @@ artikelnummer op lamberts.nl is hetzelfde.
 - Tags `burst` + `lamberts`, type Supplement, nooit `drempelvuller`. `image_links` = voorkant + de twee etiketkanten, komma-gescheiden (geen barcodekant: daar staat soms een verlopen datum op).
 - Geeft lamberts.nl minder dan 150 artikelen of een halve lijst, dan stopt de add-feed en blijft de vorige staan.
 
+**Nutergia (16-12):** zelfde verdeling, etiket en foto van nutergia.com/nl/nl (`nutergia.py`).
+
+- De Nederlandse merksite noemt geen barcodes; de koppeling staat met de hand in `KOPPEL`. Nagekeken via de Franse pagina's: 69 van de 76 barcodes exact gelijk, de rest verklaard.
+- Nieuw artikel bij Holland Pharma: de add-feed meldt "NIEUW bij Nutergia, nog niet gekoppeld". Dan een regel in `KOPPEL` zetten, en de Franse en Belgische pagina op voorzorgen nalezen.
+- De Nederlandse pagina's missen voorzorgen die Frankrijk of België wel noemt. De strengste geldt: `VOORZORGEN` (vervangt) en `EXTRA` (erbij).
+- Uitgesloten in `witte_lijst.txt`: twee displays, acht oude versies (barcode hoort bij een oud etiket), een tijdelijke actieverpakking en een huidgel.
+- Stand 16-12: 96 artikelen bij Holland Pharma, 84 in de update-feed, 81 in de add-feed (2 niet leverbaar, 1 zonder ingrediënten).
+- Titels en inhoud van Lamberts en Nutergia worden in `hp.py` al bij het lezen hersteld, zodat update- en add-feed gelijk zijn.
+
 Een `merk:`-regel wordt elke run uitgevouwen via het merkfilter van de zoekpagina: 25 per
 pagina, `&page=N`, uitgelogd leesbaar. Een nieuw product van dat merk komt dus vanzelf mee.
 Met `-artikelnr` sluit je een artikel uit.
