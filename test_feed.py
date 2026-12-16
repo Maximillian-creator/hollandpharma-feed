@@ -1,11 +1,14 @@
 """Tests op echte (uitgelogde) Holland Pharma-pagina's in testdata/. Geen netwerk."""
 from __future__ import annotations
 
+import json
 import os
+import re
 import xml.etree.ElementTree as ET
 
 import add_scraper
 import hp
+import lamberts
 import scraper
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -73,7 +76,7 @@ def test_voorraadbalk():
 
 def test_witte_lijst_geldig():
     merken, los, weg = hp.lees_witte_lijst(os.path.join(HIER, "witte_lijst.txt"))
-    assert merken == ["Klepper&Klepper", "Barkleys", "Pukka", "Yogi Tea", "Piramide"]
+    assert merken == ["Klepper&Klepper", "Barkleys", "Pukka", "Yogi Tea", "Piramide", "Lamberts"]
     assert all(a.isdigit() for a in los) and all(a.isdigit() for a in weg)
 
 
@@ -216,3 +219,75 @@ def test_bijwerkfeed_geeft_soort_mee():
     gelezen = {a: hp.lees_product(pagina(a), a) for a in ("932561",)}
     root = scraper.bouw(["932561"], gelezen, {})
     assert root.find("product").findtext("soort") == "Snoep"
+
+
+# ── Lamberts: etiket van lamberts.nl, prijs/voorraad/barcode van Holland Pharma (16-12-2026) ──
+
+def _lamberts():
+    with open(os.path.join(HIER, "testdata", "lamberts.json"), encoding="utf-8") as f:
+        d = json.load(f)
+    bron = {p["artikel"]: p for p in map(lamberts.lees, d["lamberts_nl"])}
+    return d["holland_pharma"], bron
+
+
+def test_lamberts_prijs_voorraad_en_barcode_blijven_van_holland_pharma():
+    hp_, bron = _lamberts()
+    for a, p in hp_.items():
+        v = lamberts.verrijk(p, bron)
+        assert v["verrijkt"]
+        for veld in ("artikel", "merk", "avp", "balk", "ean", "btw"):
+            assert v[veld] == p[veld]
+        assert v["ingredienten"] and v["samenstelling"] and v["fotos"]
+
+
+def test_lamberts_waarschuwing_die_alleen_holland_pharma_noemt_gaat_mee():
+    hp_, bron = _lamberts()
+    v = lamberts.verrijk(hp_["914971"], bron)               # Night time: pistache-extract
+    assert "notenallergie" in v["gebruik"] and "notenallergie" in lamberts.beschrijving(v)
+    assert "notenallergie" not in bron["914971"]["gebruik"]
+    assert "notenallergie" not in v["bewaren"] and v["gebruik"].count("notenallergie") == 1
+
+
+def test_lamberts_waarschuwing_niet_dubbel():
+    assert lamberts.extra_waarschuwingen("Neem 1 per dag. Niet gebruiken tijdens de zwangerschap.",
+                                         "Niet gebruiken tijdens zwangerschap of borstvoeding.") == []
+    assert lamberts.extra_waarschuwingen("Niet gebruiken bij\nnotenallergie.Geschikt voor veganisten", "") == \
+        ["Niet gebruiken bij notenallergie."]
+
+
+def test_lamberts_foto_volgt_het_etiket():
+    hp_, bron = _lamberts()                                  # artisjok: lamberts.nl toont 8250 mg, etiket 7425 mg
+    assert lamberts.verrijk(hp_["281217"], bron)["fotos"][0] == hp_["281217"]["foto"]
+    assert lamberts.verrijk(hp_["708844"], bron)["fotos"][0].startswith("https://lamberts.nl/")
+
+
+def test_lamberts_geen_vegan_naast_gelatine():
+    hp_, bron = _lamberts()
+    v = lamberts.verrijk(hp_["708883"], bron)
+    assert "gelatine" in v["ingredienten"].lower() and "Vegan" in bron["708883"]["dieet"]
+    assert not re.search(r"veg(an|et)", lamberts.beschrijving(v), re.I)
+
+
+def test_lamberts_add_feed_tags_en_fotos():
+    hp_, bron = _lamberts()
+    p = dict(lamberts.verrijk(hp_["914971"], bron), avp=9.95, balk=6)
+    root, _, _ = add_scraper.bouw(["914971"], {"914971": p})
+    k = root.find("product")
+    tags = k.findtext("tags").split(", ")
+    assert "drempelvuller" not in tags and {"burst", "lamberts", "hollandpharma"} <= set(tags)
+    assert k.findtext("product_type") == "Supplement" and k.findtext("published") == "false"
+    assert k.findtext("image_links").split(",")[0] == k.findtext("image")
+
+
+def test_lamberts_stopt_bij_halve_lijst():
+    import pytest
+
+    class S:
+        def get(self, *a, **k):
+            class R:
+                headers = {"X-WP-TotalPages": "1", "X-WP-Total": "211"}
+                raise_for_status = staticmethod(lambda: None)
+                json = staticmethod(lambda: [{"sku": "1"}] * 100)
+            return R()
+    with pytest.raises(SystemExit):
+        lamberts.haal_alles(S())

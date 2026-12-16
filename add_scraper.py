@@ -14,6 +14,10 @@ komt NIET in de add-feed (wel in de update-feed): eerst het etiket, dan de winke
 - niet leverbaar (voorraadbalk 1-2) → nog niet aanmaken; komt mee zodra het leverbaar is
 - published=false: Max zet ze zelf live na Nova en Themis
 - price = adviesprijs incl. btw; voorraad loopt via de update-feed
+
+Lamberts (16-12-2026): etiket en foto's komen van lamberts.nl (zie lamberts.py); prijs, voorraad
+en barcode van Holland Pharma. Deze producten krijgen de tags `burst` en `lamberts`, type
+Supplement, en nooit `drempelvuller`: in de winkelwagen-vuller horen geen supplementen.
 """
 from __future__ import annotations
 
@@ -21,6 +25,7 @@ import html
 import xml.etree.ElementTree as ET
 
 import hp
+import lamberts
 from scraper import save_xml
 
 OUTPUT_FILE = "hollandpharma_add_feed.xml"
@@ -31,6 +36,8 @@ DREMPEL_MAX = 15.00
 
 
 def beschrijving(p: dict) -> str:
+    if p.get("verrijkt"):
+        return lamberts.beschrijving(p)
     e = html.escape
     delen = [f"<p>{e(p['merk'])} {e(p['omschrijving'])}, {e(p['inhoud'].lower())}.</p>"]
     delen.append(f"<p><strong>Ingrediënten:</strong> {e(p['ingredienten'])}</p>")
@@ -67,8 +74,11 @@ def bouw(artikelen: list[str], gelezen: dict[str, dict]) -> tuple[ET.Element, li
         if not leverbaar:
             niet_leverbaar.append(f"{artikel} {p['merk']} {p['omschrijving']}")
             continue
-        vuller = "drempelvuller" if p["avp"] <= DREMPEL_MAX else ""
-        tags = ", ".join(t for t in (vuller, "hollandpharma", p["artikelgroep"].lower(), hp.btw_tag(p)) if t)
+        supplement = p["merk"] == lamberts.MERK
+        vuller = "drempelvuller" if p["avp"] <= DREMPEL_MAX and not supplement else ""
+        extra = ("burst", "lamberts") if supplement else ()
+        fotos = p.get("fotos") or [p["foto"]]
+        tags = ", ".join(t for t in (vuller, *extra, "hollandpharma", p["artikelgroep"].lower(), hp.btw_tag(p)) if t)
         # Plat: één <product>-regel, geen geneste <variants>. Stock Sync leest een
         # <variants> met precies één <variant> als los object en slaat die rij
         # dan zonder melding over (Kala, 24-09-2026: 6 van 81 producten weg).
@@ -76,7 +86,7 @@ def bouw(artikelen: list[str], gelezen: dict[str, dict]) -> tuple[ET.Element, li
         # variantgroep = handle, optie 1 = option1.
         item = ET.SubElement(root, "product")
         for tag, waarde in (("handle", hp.handle(p)), ("title", hp.titel(p)), ("vendor", p["merk"]),
-                            ("brand", p["merk"]), ("product_type", p["artikelgroep"]), ("tags", tags),
+                            ("brand", p["merk"]), ("product_type", "Supplement" if supplement else p["artikelgroep"]), ("tags", tags),
                             ("published", "false"), ("btw", p["btw"]), ("description", beschrijving(p)),
                             ("ingredienten", p["ingredienten"]), ("bewaren", p.get("bewaren", "")),
                             ("waarschuwingen", p.get("gebruik", "")),
@@ -84,7 +94,7 @@ def bouw(artikelen: list[str], gelezen: dict[str, dict]) -> tuple[ET.Element, li
                             ("sku", hp.sku(p)), ("barcode", p["ean"]), ("price", f"{p['avp']:.2f}"),
                             ("compare_at_price", ""), ("available", "true" if leverbaar else "false"),
                             ("variant_title", "Default Title"), ("option1", "Default Title"),
-                            ("image", p["foto"])):
+                            ("image", fotos[0]), ("image_links", ",".join(fotos))):
             ET.SubElement(item, tag).text = waarde
     return root, zonder_etiket, niet_leverbaar
 
@@ -96,6 +106,12 @@ def main() -> None:
     print(f"   {len(artikelen)} artikelen in totaal")
     gelezen = hp.haal_alles(artikelen, s)
     hp.rem(gelezen)
+    eigen = [a for a, p in gelezen.items() if p.get("merk") == lamberts.MERK]
+    if eigen:
+        bron = lamberts.haal_alles(s)
+        gelezen.update({a: lamberts.verrijk(gelezen[a], bron) for a in eigen})
+        print(f"   Lamberts: {sum(1 for a in eigen if gelezen[a].get('verrijkt'))} van de {len(eigen)} "
+              "artikelen met het etiket van lamberts.nl")
     root, zonder_etiket, niet_leverbaar = bouw(artikelen, gelezen)
     for regel in zonder_etiket:
         print(f"   NIET in de add-feed (geen ingrediëntenlijst op de pagina): {regel}")

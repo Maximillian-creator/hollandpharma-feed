@@ -20,9 +20,20 @@ merk: Pukka
 merk: Yogi Tea
 merk: Piramide
 
+# Lamberts (16-12-2026, Max: nieuw merk, eerst online). Etiket en foto's komen van lamberts.nl.
+# 'Lamberts Clinic Pack' is bij Holland Pharma een apart merk en komt dus niet mee.
+merk: Lamberts
+
 # Supplementen die al in de winkel staan (23-11-2026, Max: "Nutribites via Holland Pharma").
 # 15 van de 17 staan in de winkel met SKU NB180xxx; Stock Sync koppelt ze op barcode (EAN).
 bijwerken: Nutribites
 
 # Uitgesloten
 -289750  # Yogi Tea Christmas calendar 2025 — verouderd (02-11-2026)
+-289778  # Lamberts folder, geen product (16-12-2026)
+-200422  # Lamberts vloerdisplay, geen product
+-905110  # Lamberts voor hond en kat: geen dierenassortiment in de winkel (16-12-2026)
+-905111  # idem
+-905112  # idem
+-905157  # idem
+-795148  # Lamberts Sint-janskruid: gehalte spreekt zichzelf tegen (1332 of 2329 mg); eerst navragen

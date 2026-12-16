@@ -242,7 +242,8 @@ def sku(p: dict) -> str:
 
 def titel(p: dict) -> str:
     """'De beste drop ooit honing - 200 gram': merk staat apart in vendor."""
-    inhoud = re.sub(r"\b(Gram|Stuks|Milliliter)\b", lambda m: m.group(1).lower(), p.get("inhoud", ""))
+    inhoud = re.sub(r"\b(Gram|Stuks|Milliliter|Tabletten|Capsules|Vegetarische|Gummies|Kauwtabletten|Zuigtabletten)\b",
+                    lambda m: m.group(1).lower(), p.get("inhoud", ""))
     return f"{p['omschrijving']} - {inhoud}" if inhoud else p["omschrijving"]
 
 
