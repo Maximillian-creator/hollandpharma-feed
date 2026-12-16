@@ -261,6 +261,14 @@ def test_lamberts_foto_volgt_het_etiket():
     assert lamberts.verrijk(hp_["708844"], bron)["fotos"][0].startswith("https://lamberts.nl/")
 
 
+def test_lamberts_alleen_voorkant_en_etiket():
+    hp_, bron = _lamberts()
+    e = dict(bron["708844"], fotos=["https://x/voor-hr.png", "https://x/1_A2N1.png", "https://x/oud-hr.png",
+                                    "https://x/1_A7N1.png", "https://x/1_A8N1.png", "https://x/1_A9N1.png"])
+    v = lamberts.verrijk(hp_["708844"], {"708844": e})
+    assert v["fotos"] == ["https://x/voor-hr.png", "https://x/1_A7N1.png", "https://x/1_A8N1.png"]
+
+
 def test_lamberts_geen_vegan_naast_gelatine():
     hp_, bron = _lamberts()
     v = lamberts.verrijk(hp_["708883"], bron)

@@ -26,10 +26,10 @@ artikelnummer op lamberts.nl is hetzelfde.
 - Stand 16-12: Holland Pharma 208 artikelen, lamberts.nl 211, samen op artikelnummer 199.
 - Waarom: bij Holland Pharma mist meer dan de helft de ingrediëntenlijst; zonder lijst geen product.
 - Waarschuwingen die alleen Holland Pharma noemt, gaan mee. Noemt een bron gelatine, dan vervalt "vegan".
-- Handwerk staat bovenin `lamberts.py`: vier verouderde voorkantfoto's, drie fouten in naam of inhoud, vijf keer tablet/capsule verwisseld.
+- Handwerk staat bovenin `lamberts.py`: zes voorkantfoto's die van Holland Pharma komen, drie fouten in naam of inhoud, vijf keer tablet/capsule verwisseld.
 - Uitgesloten in `witte_lijst.txt`: folder, display, vier dierenproducten, en Sint-janskruid (gehalte niet eenduidig).
 - Wijzen prijzen af, dan geldt de adviesprijs van Holland Pharma (op 16-12 anders bij 142 van de 199).
-- Tags `burst` + `lamberts`, type Supplement, nooit `drempelvuller`. `image_links` = alle foto's, komma-gescheiden.
+- Tags `burst` + `lamberts`, type Supplement, nooit `drempelvuller`. `image_links` = voorkant + de twee etiketkanten, komma-gescheiden (geen barcodekant: daar staat soms een verlopen datum op).
 - Geeft lamberts.nl minder dan 150 artikelen of een halve lijst, dan stopt de add-feed en blijft de vorige staan.
 
 Een `merk:`-regel wordt elke run uitgevouwen via het merkfilter van de zoekpagina: 25 per

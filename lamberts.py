@@ -35,7 +35,11 @@ ZELFDE_ETIKET: dict[str, str] = {}
 # Handwerk van 16-12-2026: alle 199 etiketten en potfoto's naast elkaar gelegd.
 # Voorkant op lamberts.nl hoort bij een oude formule of verpakking (artisjok 8250 in plaats van
 # 7425 mg, CalAsorb zonder D3, glucosamine nog mét chondroïtine): de foto van Holland Pharma gaat voor.
-FOTO_HP = {"281217", "812628", "949315", "946820"}
+# Bij 946820, 814502 en 946826 is de pot op lamberts.nl vergeeld gefotografeerd.
+FOTO_HP = {"281217", "812628", "949315", "946820", "814502", "946826"}
+# Van de extra foto's blijven alleen de twee etiketkanten (…_A7N1, …_A8N1). De barcodekant toont soms
+# een verlopen houdbaarheidsdatum (groene thee: 12/2023) en dubbele voorkanten zijn oude verpakkingen.
+_ETIKETFOTO = re.compile(r"_A[78]N1", re.I)
 # Fouten in de gegevens van Holland Pharma (op de pot staat het goed).
 OMSCHRIJVING = {"814502": "Paardenkastanje complex (Aescine, Horse Chestnut)",
                 "283459": "Glucosamine QCV vegan"}
@@ -191,10 +195,8 @@ def verrijk(p: dict, bron: dict[str, dict]) -> dict:
         uit["gebruik"] = _VEGA_ZIN.sub("", uit["gebruik"]).strip()
         uit["standaard"] = [r for r in uit["standaard"] if not _VEGA_ZIN.match(r)]
     hp_foto = [p["foto"]] if p.get("foto") else []
-    if p["artikel"] in FOTO_HP and hp_foto:
-        uit["fotos"] = hp_foto + e["fotos"][1:]
-    else:
-        uit["fotos"] = e["fotos"] or hp_foto
+    voorkant = hp_foto if p["artikel"] in FOTO_HP and hp_foto else (e["fotos"][:1] or hp_foto)
+    uit["fotos"] = voorkant + [f for f in e["fotos"][1:] if _ETIKETFOTO.search(f)]
     uit["verrijkt"] = True
     return uit
 
