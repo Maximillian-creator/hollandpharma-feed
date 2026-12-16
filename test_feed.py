@@ -261,6 +261,12 @@ def test_lamberts_foto_volgt_het_etiket():
     assert lamberts.verrijk(hp_["708844"], bron)["fotos"][0].startswith("https://lamberts.nl/")
 
 
+def test_lamberts_cafeine_groene_thee():
+    hp_, bron = _lamberts()
+    p = dict(hp_["708844"], artikel="778516")
+    assert "cafeïne (25 mg tot 40 mg per tablet)" in lamberts.verrijk(p, {"778516": bron["708844"]})["gebruik"]
+
+
 def test_lamberts_alleen_voorkant_en_etiket():
     hp_, bron = _lamberts()
     e = dict(bron["708844"], fotos=["https://x/voor-hr.png", "https://x/1_A2N1.png", "https://x/oud-hr.png",

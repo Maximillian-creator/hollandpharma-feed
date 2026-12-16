@@ -48,6 +48,8 @@ INHOUD = {"226120": "30 Capsules"}
 EENHEID = {"915436": ("1 tablet", "1 capsule"), "283973": ("1 tablet", "1 capsule"),
            "222225": ("1 tablet", "1 capsule"), "795152": ("1 capsule", "1 tablet"),
            "779402": ("2 capsules", "2 tabletten")}
+# Staat op het etiket (foto …_A8N1 op lamberts.nl), maar in geen van beide webteksten.
+VAN_HET_ETIKET = {"778516": "Bevat van nature cafeïne (25 mg tot 40 mg per tablet). Niet aanbevolen voor kinderen."}
 # lamberts.nl noemt hier een strengere leeftijdsgrens dan Holland Pharma; de strengste geldt.
 GEEN_HP_WAARSCHUWING = {"283255"}
 
@@ -190,6 +192,8 @@ def verrijk(p: dict, bron: dict[str, dict]) -> dict:
         bekend = " ".join([uit.get("gebruik", "")] + uit["standaard"])
         extra = extra_waarschuwingen(p.get("gebruik", ""), bekend)
         uit["gebruik"] = "\n".join([r for r in [uit.get("gebruik", "")] if r] + extra)
+    if p["artikel"] in VAN_HET_ETIKET:
+        uit["gebruik"] += "\n" + VAN_HET_ETIKET[p["artikel"]]
     if _DIERLIJK.search(uit["ingredienten"]):     # 'vegan' naast gelatine: dat beweren we niet
         uit["dieet"] = [d for d in uit["dieet"] if not d.lower().startswith("veg")]
         uit["gebruik"] = _VEGA_ZIN.sub("", uit["gebruik"]).strip()
