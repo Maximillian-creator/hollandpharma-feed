@@ -2341,9 +2341,2622 @@
     <soort>Thee</soort>
   </product>
   <product>
+    <sku>HP-789904</sku>
+    <barcode>5055148412135</barcode>
+    <title>A-Z Multi - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-a-z-multi-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819450</sku>
+    <barcode>5055148411060</barcode>
+    <title>Acetyl-L-Carnitine 500mg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>43.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-acetyl-l-carnitine-500mg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-200534</sku>
+    <barcode>5055148415617</barcode>
+    <title>Acidophilus Extra 10 - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>33.99</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-acidophilus-extra-10-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819549</sku>
+    <barcode>5055148409890</barcode>
+    <title>Alfa liponzuur 300mg - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-alfa-liponzuur-300mg-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-817233</sku>
+    <barcode>5055148408558</barcode>
+    <title>Antioxidant complex super sterk - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>37.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-antioxidant-complex-super-sterk-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-281217</sku>
+    <barcode>5055148413743</barcode>
+    <title>Artisjok extract - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-artisjok-extract-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-288405</sku>
+    <barcode>5055148415334</barcode>
+    <title>Ashwagandha advanced - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-ashwagandha-advanced-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-226120</sku>
+    <barcode>5055148413088</barcode>
+    <title>Astaxanthine 8mg - 30 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>22.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-astaxanthine-8mg-30-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-908031</sku>
+    <barcode>5055148411015</barcode>
+    <title>BCAA Complex - 180 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>44.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-bcaa-complex-180-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708819</sku>
+    <barcode>5055148401641</barcode>
+    <title>Betaine HCL 324mg/Pepsine 5mg - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-betaine-hcl-324mg-pepsine-5mg-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-936934</sku>
+    <barcode>5055148414528</barcode>
+    <title>Bio-ijzer complex - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-bio-ijzer-complex-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-287165</sku>
+    <barcode>5055148414733</barcode>
+    <title>Bioom balans advanced gummies - 30 gummies</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-bioom-balans-advanced-gummies-30-gummies</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-287164</sku>
+    <barcode>5055148414740</barcode>
+    <title>Bioom balans gummies - 30 gummies</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-bioom-balans-gummies-30-gummies</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-946820</sku>
+    <barcode>5055148413590</barcode>
+    <title>Borageolie starflower 1000mg - 90 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-borageolie-starflower-1000mg-90-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-935323</sku>
+    <barcode>5055148413118</barcode>
+    <title>Bromelaine 1250gdu - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-bromelaine-1250gdu-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-812628</sku>
+    <barcode>5055148411749</barcode>
+    <title>CalAsorb (calciumcitraat) en vitamine D3 - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>17.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-calasorb-calciumcitraat-en-vitamine-d3-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-849019</sku>
+    <barcode>5055148411732</barcode>
+    <title>CalAsorb (calciumcitraat) en vitamine D3 - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-calasorb-calciumcitraat-en-vitamine-d3-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708847</sku>
+    <barcode>5055148401733</barcode>
+    <title>Calcium kauwtabletten 400mg met vitamine D en FOS - 60 kauwtabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>16.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-calcium-kauwtabletten-400mg-met-vitamine-d-en-fos-60-kauwtabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-814967</sku>
+    <barcode>5055148407599</barcode>
+    <title>Candaway - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-candaway-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-912491</sku>
+    <barcode>5055148412715</barcode>
+    <title>Choline lever complex - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-choline-lever-complex-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-779400</sku>
+    <barcode>5055148402020</barcode>
+    <title>Chromium complex - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-chromium-complex-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-817230</sku>
+    <barcode>5055148408503</barcode>
+    <title>CLA 1000mg - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-cla-1000mg-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-836508</sku>
+    <barcode>5055148410377</barcode>
+    <title>Co enzym Q10 100mg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>59.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-co-enzym-q10-100mg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-233001</sku>
+    <barcode>5055148412951</barcode>
+    <title>Co enzym Q10 100mg (Ubiquinol) - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>73.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-co-enzym-q10-100mg-ubiquinol-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-707253</sku>
+    <barcode>5055148400132</barcode>
+    <title>Co enzym Q10 30mg - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>40.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-co-enzym-q10-30mg-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819903</sku>
+    <barcode>5055148410322</barcode>
+    <title>Co-Enzym Q10 200mg - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>89.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-co-enzym-q10-200mg-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-915436</sku>
+    <barcode>5055148414986</barcode>
+    <title>Cogni-focus - 30 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-cogni-focus-30-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-288315</sku>
+    <barcode>5055148404376</barcode>
+    <title>Colladeen - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>38.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-colladeen-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-814525</sku>
+    <barcode>5055148407001</barcode>
+    <title>Colladeen derma plus - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>44.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-colladeen-derma-plus-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-283902</sku>
+    <barcode>5055148414344</barcode>
+    <title>Collageen perfectie complex - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-collageen-perfectie-complex-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-286382</sku>
+    <barcode>5055148414900</barcode>
+    <title>Collageen poeder - 100 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>59.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-collageen-poeder-100-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-970075</sku>
+    <barcode>5055148414177</barcode>
+    <title>Cranberry - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-cranberry-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-707263</sku>
+    <barcode>5055148403058</barcode>
+    <title>Cranberry complex - 100 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-cranberry-complex-100-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-707272</sku>
+    <barcode>5055148401795</barcode>
+    <title>Crataegus 2500mg (hawthorn) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>5</quantity>
+    <handle>lamberts-crataegus-2500mg-hawthorn-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-932068</sku>
+    <barcode>5055148412678</barcode>
+    <title>Curcuma 20.000mg (turmeric) - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>59.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-curcuma-20-000mg-turmeric-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-932069</sku>
+    <barcode>5055148412661</barcode>
+    <title>Curcuma 20.000mg (turmeric) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-curcuma-20-000mg-turmeric-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-912917</sku>
+    <barcode>5055148412616</barcode>
+    <title>Curcuma fast release (Turmeric) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-curcuma-fast-release-turmeric-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-912918</sku>
+    <barcode>5055148412609</barcode>
+    <title>Curcuma fast release (Turmeric) - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>47.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-curcuma-fast-release-turmeric-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914972</sku>
+    <barcode>5055148414931</barcode>
+    <title>Curcumine ultra+ - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>64.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-curcumine-ultra-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708821</sku>
+    <barcode>5055148403003</barcode>
+    <title>Digestizyme spijsverteringsenzymen - 100 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>37.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-digestizyme-spijsverteringsenzymen-100-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905220</sku>
+    <barcode>5055148411442</barcode>
+    <title>Duindoornolie 1000mg - 30 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-duindoornolie-1000mg-30-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-713340</sku>
+    <barcode>5055148402464</barcode>
+    <title>Echinacea 1000mg met zink en vitamine C - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>25.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-echinacea-1000mg-met-zink-en-vitamine-c-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819811</sku>
+    <barcode>5055148410308</barcode>
+    <title>Eyewise krachtige luteïne 20mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>38.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-eyewise-krachtige-luteine-20mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-813848</sku>
+    <barcode>5055148411657</barcode>
+    <title>Eyewise krachtige luteïne 20mg met omega 3 - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>44.95</price>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>lamberts-eyewise-krachtige-luteine-20mg-met-omega-3-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>geen voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-811184</sku>
+    <barcode>5055148404925</barcode>
+    <title>FEMA 45+ - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>72.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-fema-45-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708817</sku>
+    <barcode>5055148409166</barcode>
+    <title>FOS Fructo-oligosachariden poeder - 500 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>38.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-fos-fructo-oligosachariden-poeder-500-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-713341</sku>
+    <barcode>5055148400019</barcode>
+    <title>Gember (ginger) - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>23.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-gember-ginger-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-721029</sku>
+    <barcode>5055148404017</barcode>
+    <title>Ginkgo 6000mg time release - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>44.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-ginkgo-6000mg-time-release-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-960610</sku>
+    <barcode>5055148412999</barcode>
+    <title>Ginkgo 6000mg time release - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>21.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-ginkgo-6000mg-time-release-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-866634</sku>
+    <barcode>5055148405120</barcode>
+    <title>Ginseng Koreaans 1200mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>18.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-ginseng-koreaans-1200mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-799141</sku>
+    <barcode>5055148402778</barcode>
+    <title>Ginseng Siberisch 1500mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-ginseng-siberisch-1500mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-949315</sku>
+    <barcode>5055148413736</barcode>
+    <title>Glucosamine &amp; phytodroitine complex vegan - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-glucosamine-phytodroitine-complex-vegan-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-949195</sku>
+    <barcode>5055148413750</barcode>
+    <title>Glucosamine 1100 vegan - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-glucosamine-1100-vegan-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-949196</sku>
+    <barcode>5055148413781</barcode>
+    <title>Glucosamine compleet vegan - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>36.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-glucosamine-compleet-vegan-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-283459</sku>
+    <barcode>5055148413842</barcode>
+    <title>Glucosamine QVC vegan - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-glucosamine-qvc-vegan-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914909</sku>
+    <barcode>5055148414030</barcode>
+    <title>Griffonia zaad extract 5-HTP 100mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>37.95</price>
+    <available>true</available>
+    <quantity>5</quantity>
+    <handle>lamberts-griffonia-zaad-extract-5-htp-100mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-778516</sku>
+    <barcode>5055148409050</barcode>
+    <title>Groene thee 5000mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-groene-thee-5000mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708858</sku>
+    <barcode>5055148403102</barcode>
+    <title>GTF chroom 200mcg - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-gtf-chroom-200mcg-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-714001</sku>
+    <barcode>5055148401931</barcode>
+    <title>IJzer citraat 14mg - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>17.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-ijzer-citraat-14mg-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-288094</sku>
+    <barcode>5055148415235</barcode>
+    <title>Immune-Guard betaglucanen en D3, C, selenium, zink - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>35.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-immune-guard-betaglucanen-en-d3-c-selenium-zink-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-915441</sku>
+    <barcode>5055148414702</barcode>
+    <title>Imuno-strength gummies - 60 gummies</title>
+    <vendor>Lamberts</vendor>
+    <price>23.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-imuno-strength-gummies-60-gummies</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905218</sku>
+    <barcode>5055148411640</barcode>
+    <title>Jodium 150mcg (iodine) - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>15.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-jodium-150mcg-iodine-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-811183</sku>
+    <barcode>5055148404895</barcode>
+    <title>Kaneel 2500mg (cinnamon) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>31.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-kaneel-2500mg-cinnamon-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-707259</sku>
+    <barcode>5055148400262</barcode>
+    <title>Kiezelzuur uit bamboe (silica 200mg) - 90 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-kiezelzuur-uit-bamboe-silica-200mg-90-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-935313</sku>
+    <barcode>5055148413132</barcode>
+    <title>Knoflook (garlic) 8250mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-knoflook-garlic-8250mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-816021</sku>
+    <barcode>5055148408107</barcode>
+    <title>L-Arginine 1000mg - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-arginine-1000mg-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-729417</sku>
+    <barcode>5055148411077</barcode>
+    <title>L-Carnitine 500mg - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>47.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-carnitine-500mg-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-908229</sku>
+    <barcode>5055148411039</barcode>
+    <title>L-Glutamine 500mg - 90 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>35.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-glutamine-500mg-90-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-285151</sku>
+    <barcode>5055148403737</barcode>
+    <title>L-Glutamine poeder - 500 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>57.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-glutamine-poeder-500-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708882</sku>
+    <barcode>5055148401566</barcode>
+    <title>L-Glutathion complex - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>42.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-glutathion-complex-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708883</sku>
+    <barcode>5055148410957</barcode>
+    <title>L-Histidine 500mg - 30 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-histidine-500mg-30-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-946559</sku>
+    <barcode>5055148413279</barcode>
+    <title>L-Lysine 1000mg - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-lysine-1000mg-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708885</sku>
+    <barcode>5055148411008</barcode>
+    <title>L-Methionine 500mg - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>23.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-methionine-500mg-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708808</sku>
+    <barcode>5055148403195</barcode>
+    <title>L-Ornithine 500mg - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-ornithine-500mg-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708809</sku>
+    <barcode>5055148410995</barcode>
+    <title>L-Phenylalanine 500mg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>28.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-phenylalanine-500mg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-283972</sku>
+    <barcode>5055148414412</barcode>
+    <title>L-Theanine &amp; citroenmelisse complex - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-theanine-citroenmelisse-complex-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-283973</sku>
+    <barcode>5055148414436</barcode>
+    <title>L-Theanine 200mg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>31.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-theanine-200mg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708812</sku>
+    <barcode>5055148410964</barcode>
+    <title>L-Tyrosine 500mg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>25.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-l-tyrosine-500mg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914725</sku>
+    <barcode>5055148414580</barcode>
+    <title>Lactase enzym 9000 FCC - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>25.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-lactase-enzym-9000-fcc-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-707254</sku>
+    <barcode>5055148400606</barcode>
+    <title>Lecithine 1200mg - 120 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-lecithine-1200mg-120-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-946821</sku>
+    <barcode>5055148413606</barcode>
+    <title>Levertraanolie 1000mg - 180 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-levertraanolie-1000mg-180-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708839</sku>
+    <barcode>5055148402396</barcode>
+    <title>Lijnzaadolie (flaxseed oil) 1000mg - 90 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>26.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-lijnzaadolie-flaxseed-oil-1000mg-90-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708859</sku>
+    <barcode>5055148402136</barcode>
+    <title>MagAsorb (magnesiumcitraat) 150mg - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-magasorb-magnesiumcitraat-150mg-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708860</sku>
+    <barcode>5055148402228</barcode>
+    <title>MagAsorb (magnesiumcitraat) 150mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-magasorb-magnesiumcitraat-150mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905195</sku>
+    <barcode>5055148411459</barcode>
+    <title>MagAsorb (magnesiumcitraat) 375mg poeder - 165 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-magasorb-magnesiumcitraat-375mg-poeder-165-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905177</sku>
+    <barcode>5055148411428</barcode>
+    <title>Magnesium 375 - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-magnesium-375-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-912921</sku>
+    <barcode>5055148412876</barcode>
+    <title>Magnesium 375 - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-magnesium-375-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-915438</sku>
+    <barcode>5055148414979</barcode>
+    <title>Magnesium citraat gummies - 40 gummies</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>10</quantity>
+    <handle>lamberts-magnesium-citraat-gummies-40-gummies</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-931957</sku>
+    <barcode>5055148412821</barcode>
+    <title>Mangaan (manganese) 4mg - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>16.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-mangaan-manganese-4mg-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-946822</sku>
+    <barcode>5055148413583</barcode>
+    <title>Mariadistel 200mg silymarin - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-mariadistel-200mg-silymarin-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-970076</sku>
+    <barcode>5055148414252</barcode>
+    <title>Maxi-Hair multi met biotine, zink en selenium - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-maxi-hair-multi-met-biotine-zink-en-selenium-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708922</sku>
+    <barcode>5055148400514</barcode>
+    <title>Mega mineral complex - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-mega-mineral-complex-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-936935</sku>
+    <barcode>5055148414481</barcode>
+    <title>Menopauze complex - 30 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-menopauze-complex-30-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905105</sku>
+    <barcode>5055148410698</barcode>
+    <title>Methyl B complex - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>28.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-methyl-b-complex-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-283272</sku>
+    <barcode>5055148414160</barcode>
+    <title>Methylfolaat 400mcg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-methylfolaat-400mcg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-815544</sku>
+    <barcode>5055148407742</barcode>
+    <title>MSM 1000mg - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-msm-1000mg-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708836</sku>
+    <barcode>5055148411954</barcode>
+    <title>Multi-Guard - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>40.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-932151</sku>
+    <barcode>5055148411985</barcode>
+    <title>Multi-Guard - 30 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>18.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-30-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819570</sku>
+    <barcode>5055148412111</barcode>
+    <title>Multi-Guard ADR - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>45.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-adr-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-932051</sku>
+    <barcode>5055148412708</barcode>
+    <title>Multi-Guard ADR - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-adr-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-223345</sku>
+    <barcode>5055148412500</barcode>
+    <title>Multi-Guard advance 50+ - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>38.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-advance-50-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-915440</sku>
+    <barcode>5055148414719</barcode>
+    <title>Multi-Guard for kids gummies - 60 gummies</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>lamberts-multi-guard-for-kids-gummies-60-gummies</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>geen voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-723985</sku>
+    <barcode>5055148405557</barcode>
+    <title>Multi-Guard for kids multi kauwtabletten - 100 kauwtabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>26.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-for-kids-multi-kauwtabletten-100-kauwtabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-915439</sku>
+    <barcode>5055148414726</barcode>
+    <title>Multi-Guard haar huid nagel gummies - 60 gummies</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-haar-huid-nagel-gummies-60-gummies</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914568</sku>
+    <barcode>5055148413323</barcode>
+    <title>Multi-Guard ijzervrij - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-ijzervrij-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914569</sku>
+    <barcode>5055148413316</barcode>
+    <title>Multi-Guard methyl - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>46.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-methyl-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-811799</sku>
+    <barcode>5055148412166</barcode>
+    <title>Multi-Guard osteo advance 50+ - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>59.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-osteo-advance-50-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-280402</sku>
+    <barcode>5055148406431</barcode>
+    <title>Multi-Guard sport - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-sport-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-289093</sku>
+    <barcode>5055148415167</barcode>
+    <title>Multi-Guard sugar control - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>61.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-sugar-control-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-970077</sku>
+    <barcode>5055148414238</barcode>
+    <title>Multi-Guard zwangerschap - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-guard-zwangerschap-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-932992</sku>
+    <barcode>5055148412623</barcode>
+    <title>Multi-Max multi met druivenpitextract - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-multi-max-multi-met-druivenpitextract-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905168</sku>
+    <barcode>5055148411251</barcode>
+    <title>Myo-inositol - 200 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>38.95</price>
+    <available>true</available>
+    <quantity>10</quantity>
+    <handle>lamberts-myo-inositol-200-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-117881</sku>
+    <barcode>5055148414856</barcode>
+    <title>N acetyl cysteine - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>32.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-n-acetyl-cysteine-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708887</sku>
+    <barcode>5055148401122</barcode>
+    <title>Natuurlijke Beta-Caroteen - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>36.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-natuurlijke-beta-caroteen-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-936936</sku>
+    <barcode>5055148414504</barcode>
+    <title>Neuro-Guard met vitamine B1, B6 en B12 - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>2</quantity>
+    <handle>lamberts-neuro-guard-met-vitamine-b1-b6-en-b12-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>beperkte voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-964478</sku>
+    <barcode>5055148413644</barcode>
+    <title>Neuro-logical PEA 200mg palmitoylethanolamide - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-neuro-logical-pea-200mg-palmitoylethanolamide-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-283255</sku>
+    <barcode>5055148414092</barcode>
+    <title>Neuro-logical Plus PEA 400mg palmitoylethanolamide - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>57.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-neuro-logical-plus-pea-400mg-palmitoylethanolamide-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914971</sku>
+    <barcode>5055148414870</barcode>
+    <title>Night time - 30 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>48.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-night-time-30-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914978</sku>
+    <barcode>5055148414948</barcode>
+    <title>Night time kruiden complex - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>35.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-night-time-kruiden-complex-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-817487</sku>
+    <barcode>5055148409135</barcode>
+    <title>Omega 3 6 9 visolie 1200mg + vitamine D3 - 120 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>lamberts-omega-3-6-9-visolie-1200mg-vitamine-d3-120-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>zeer beperkte voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-937047</sku>
+    <barcode>5055148414832</barcode>
+    <title>Omega 3 for kids - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>22.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-omega-3-for-kids-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905106</sku>
+    <barcode>5055148410674</barcode>
+    <title>Omega 3 ultra pure visolie 1300mg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>54.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-omega-3-ultra-pure-visolie-1300mg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-286381</sku>
+    <barcode>5055148414818</barcode>
+    <title>Omega 3 vegan - 30 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-omega-3-vegan-30-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-203000</sku>
+    <barcode>5055148412050</barcode>
+    <title>Osteoguard - 30 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>13.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-osteoguard-30-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708850</sku>
+    <barcode>5055148412067</barcode>
+    <title>Osteoguard - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>28.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-osteoguard-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-849141</sku>
+    <barcode>5055148412401</barcode>
+    <title>Osteoguard advance - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>34.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-osteoguard-advance-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-814502</sku>
+    <barcode>5055148403522</barcode>
+    <title>Paardenkanstanje complex (Aescine, Horse Chestnut) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>30.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-paardenkanstanje-complex-aescine-horse-chestnut-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-289090</sku>
+    <barcode>5055148415402</barcode>
+    <title>Pea proteinepoeder - 360 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pea-proteinepoeder-360-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-844152</sku>
+    <barcode>5055148411756</barcode>
+    <title>Pepermuntolie 100mg - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pepermuntolie-100mg-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-817232</sku>
+    <barcode>5055148408534</barcode>
+    <title>Phosphatidyl serine 100mg met Zink - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>63.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-phosphatidyl-serine-100mg-met-zink-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-739364</sku>
+    <barcode>5055148403041</barcode>
+    <title>Pijnboombast extract (Pycnogenol 40mg) - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>70.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pijnboombast-extract-pycnogenol-40mg-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819526</sku>
+    <barcode>5055148408527</barcode>
+    <title>Plant sterolen 800mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>35.95</price>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>lamberts-plant-sterolen-800mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>geen voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-970078</sku>
+    <barcode>5055148414283</barcode>
+    <title>Premtesse - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-premtesse-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819611</sku>
+    <barcode>5055148409944</barcode>
+    <title>Prostex 320mg beta sitosterol - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>32.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-prostex-320mg-beta-sitosterol-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-931714</sku>
+    <barcode>5055148412425</barcode>
+    <title>Pulse Pure visolie 1300mg + CoQ10 100mg - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>69.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pulse-pure-visolie-1300mg-coq10-100mg-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-811798</sku>
+    <barcode>5055148405472</barcode>
+    <title>Pure Orac omega visolie 1200mg - 120 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>59.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pure-orac-omega-visolie-1200mg-120-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708844</sku>
+    <barcode>5055148405106</barcode>
+    <title>Pure visolie 1100mg omega 3 - 120 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>49.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pure-visolie-1100mg-omega-3-120-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708845</sku>
+    <barcode>5055148400477</barcode>
+    <title>Pure visolie 1100mg omega 3 - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pure-visolie-1100mg-omega-3-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-815600</sku>
+    <barcode>5055148407575</barcode>
+    <title>Pure visolie 1100mg omega 3 - 180 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>60.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-pure-visolie-1100mg-omega-3-180-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-946823</sku>
+    <barcode>5055148413460</barcode>
+    <title>Quercetine 500mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>42.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-quercetine-500mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-782359</sku>
+    <barcode>5055148402822</barcode>
+    <title>Refreshall - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-refreshall-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-936937</sku>
+    <barcode>5055148414542</barcode>
+    <title>Rhodiola rosea - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>43.95</price>
+    <available>true</available>
+    <quantity>10</quantity>
+    <handle>lamberts-rhodiola-rosea-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708893</sku>
+    <barcode>5055148401542</barcode>
+    <title>Riboflavine 50mg (Vitamine B2) - 100 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-riboflavine-50mg-vitamine-b2-100-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-817375</sku>
+    <barcode>5055148409074</barcode>
+    <title>Rozenbottel 10.000mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-rozenbottel-10-000mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-290407</sku>
+    <barcode>5055148415518</barcode>
+    <title>Saccharomyces boulardii - 30 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>26.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-saccharomyces-boulardii-30-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-789902</sku>
+    <barcode>5055148403416</barcode>
+    <title>Salie (sage) - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>31.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-salie-sage-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708866</sku>
+    <barcode>5055148402891</barcode>
+    <title>Selenium 200mcg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>17.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-selenium-200mcg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708867</sku>
+    <barcode>5055148400002</barcode>
+    <title>Selenium 200mcg met vitamine A C E - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>20.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-selenium-200mcg-met-vitamine-a-c-e-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819834</sku>
+    <barcode>5055148410360</barcode>
+    <title>Silica compleet - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-silica-compleet-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-774463</sku>
+    <barcode>5055148406622</barcode>
+    <title>Soja isoflavonen 50mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-soja-isoflavonen-50mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708810</sku>
+    <barcode>5055148410971</barcode>
+    <title>Taurine 500mg - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>18.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-taurine-500mg-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-779550</sku>
+    <barcode>5055148402280</barcode>
+    <title>Teunisbloem met borageolie 1000mg - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-teunisbloem-met-borageolie-1000mg-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708841</sku>
+    <barcode>5055148400507</barcode>
+    <title>Teunisbloemolie 1000mg (pure evening primrose oil) - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>33.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-teunisbloemolie-1000mg-pure-evening-primrose-oil-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708842</sku>
+    <barcode>5055148403652</barcode>
+    <title>Teunisbloemolie 500mg (pure evening primrose oil) - 180 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>37.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-teunisbloemolie-500mg-pure-evening-primrose-oil-180-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-933147</sku>
+    <barcode>5055148412029</barcode>
+    <title>Turmemoric met curcuma, luteïne en rozemarijn - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-turmemoric-met-curcuma-luteine-en-rozemarijn-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-714003</sku>
+    <barcode>5055148401528</barcode>
+    <title>Valeriaan 1600mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>25.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-valeriaan-1600mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-912919</sku>
+    <barcode>5055148412784</barcode>
+    <title>Vegan DHA 250mg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vegan-dha-250mg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-914970</sku>
+    <barcode>5055148414764</barcode>
+    <title>Vegan omega 3 olie - 150 milliliter</title>
+    <vendor>Lamberts</vendor>
+    <price>37.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vegan-omega-3-olie-150-milliliter</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-779402</sku>
+    <barcode>5055148408435</barcode>
+    <title>Veintain (met ginkgo, kaneel) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>32.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-veintain-met-ginkgo-kaneel-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708892</sku>
+    <barcode>5055148401757</barcode>
+    <title>Vitamine B1 100mg (thiamine) - 90 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>21.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b1-100mg-thiamine-90-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708890</sku>
+    <barcode>5055148400699</barcode>
+    <title>Vitamine B100 complex - 200 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>75.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b100-complex-200-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708891</sku>
+    <barcode>5055148400316</barcode>
+    <title>Vitamine B100 complex - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b100-complex-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708900</sku>
+    <barcode>5055148400231</barcode>
+    <title>Vitamine B11 400mcg (foliumzuur) - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>14.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b11-400mcg-foliumzuur-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-815543</sku>
+    <barcode>5055148407773</barcode>
+    <title>Vitamine B12 1000mcg (cyanocobalamine) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>17.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b12-1000mcg-cyanocobalamine-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-817608</sku>
+    <barcode>5055148409425</barcode>
+    <title>Vitamine B12 1000mcg (methylcobalamine) - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>17.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b12-1000mcg-methylcobalamine-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708902</sku>
+    <barcode>5055148401825</barcode>
+    <title>Vitamine B12 100mcg (methylcobalamine) - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>13.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b12-100mcg-methylcobalamine-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708894</sku>
+    <barcode>5055148401894</barcode>
+    <title>Vitamine B3 250mg (nicotinamide) - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>24.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b3-250mg-nicotinamide-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708895</sku>
+    <barcode>5055148401368</barcode>
+    <title>Vitamine B5 (calcium pantothenaat) time release - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>22.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b5-calcium-pantothenaat-time-release-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-287333</sku>
+    <barcode>5055148414849</barcode>
+    <title>Vitamine B50 complex - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>36.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b50-complex-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708889</sku>
+    <barcode>5055148400217</barcode>
+    <title>Vitamine B50 complex - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>22.95</price>
+    <available>true</available>
+    <quantity>5</quantity>
+    <handle>lamberts-vitamine-b50-complex-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-958047</sku>
+    <barcode>5055148411831</barcode>
+    <title>Vitamine B6 (P5P) 20mg - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>21.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b6-p5p-20mg-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708899</sku>
+    <barcode>5055148401610</barcode>
+    <title>Vitamine B8 500mcg (biotine) - 90 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-b8-500mcg-biotine-90-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708905</sku>
+    <barcode>5055148400675</barcode>
+    <title>Vitamine C (ascorbinezuur) poeder - 250 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>36.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-ascorbinezuur-poeder-250-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708906</sku>
+    <barcode>5055148400682</barcode>
+    <title>Vitamine C (calciumascorbaat) poeder - 250 gram</title>
+    <vendor>Lamberts</vendor>
+    <price>32.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-calciumascorbaat-poeder-250-gram</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-283764</sku>
+    <barcode>5055148414078</barcode>
+    <title>Vitamine C 1000mg &amp; bioflavonoiden - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-1000mg-bioflavonoiden-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708915</sku>
+    <barcode>5055148400712</barcode>
+    <title>Vitamine C 1000mg &amp; bioflavonoiden time release - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>41.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-1000mg-bioflavonoiden-time-release-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708916</sku>
+    <barcode>5055148400293</barcode>
+    <title>Vitamine C 1000mg &amp; bioflavonoiden time release - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>18.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-1000mg-bioflavonoiden-time-release-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-723992</sku>
+    <barcode>5055148403119</barcode>
+    <title>Vitamine C 1500mg &amp; bioflavonoiden time release - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>42.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-1500mg-bioflavonoiden-time-release-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708912</sku>
+    <barcode>5055148401238</barcode>
+    <title>Vitamine C 500 gentle (calciumascorbaat) - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>23.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-500-gentle-calciumascorbaat-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708917</sku>
+    <barcode>5055148400309</barcode>
+    <title>Vitamine C 500mg &amp; bioflavonoiden time release - 100 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-500mg-bioflavonoiden-time-release-100-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708918</sku>
+    <barcode>5055148400729</barcode>
+    <title>Vitamine C 500mg &amp; bioflavonoiden time release - 250 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>39.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-500mg-bioflavonoiden-time-release-250-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-789906</sku>
+    <barcode>5055148403553</barcode>
+    <title>Vitamine C 500mg rutine &amp; bioflavonoiden - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>23.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-c-500mg-rutine-bioflavonoiden-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-817715</sku>
+    <barcode>5055148409708</barcode>
+    <title>Vitamine D3 1000IE 25mcg - 120 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>18.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-d3-1000ie-25mcg-120-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-946825</sku>
+    <barcode>5055148413613</barcode>
+    <title>Vitamine D3 1000IE 25mcg en K2 90mcg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-d3-1000ie-25mcg-en-k2-90mcg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-915437</sku>
+    <barcode>5055148414696</barcode>
+    <title>Vitamine D3 1000IE 25mcg gummies - 60 gummies</title>
+    <vendor>Lamberts</vendor>
+    <price>23.95</price>
+    <available>true</available>
+    <quantity>2</quantity>
+    <handle>lamberts-vitamine-d3-1000ie-25mcg-gummies-60-gummies</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>beperkte voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-848579</sku>
+    <barcode>5055148412890</barcode>
+    <title>Vitamine D3 1000IE 25mcg vegan - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>20.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-d3-1000ie-25mcg-vegan-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-222225</sku>
+    <barcode>5055148413033</barcode>
+    <title>Vitamine D3 2000IE 50mcg - 120 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>20.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-d3-2000ie-50mcg-120-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-948298</sku>
+    <barcode>5055148413804</barcode>
+    <title>Vitamine D3 2000IE 50mcg en K2 90mcg - 90 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>44.95</price>
+    <available>true</available>
+    <quantity>5</quantity>
+    <handle>lamberts-vitamine-d3-2000ie-50mcg-en-k2-90mcg-90-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>voorraad aanwezig</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819908</sku>
+    <barcode>5055148411183</barcode>
+    <title>Vitamine D3 3000IE 75mcg - 120 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>25.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-d3-3000ie-75mcg-120-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-793673</sku>
+    <barcode>5055148403942</barcode>
+    <title>Vitamine D3 400IE 10mcg - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>14.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-d3-400ie-10mcg-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-912920</sku>
+    <barcode>5055148412807</barcode>
+    <title>Vitamine D3 druppels - 20 milliliter</title>
+    <vendor>Lamberts</vendor>
+    <price>15.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-d3-druppels-20-milliliter</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-707276</sku>
+    <barcode>5055148400033</barcode>
+    <title>Vitamine E 250IE natuurlijk - 100 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-e-250ie-natuurlijk-100-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-707278</sku>
+    <barcode>5055148400040</barcode>
+    <title>Vitamine E 400IE natuurlijk - 60 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-e-400ie-natuurlijk-60-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-713336</sku>
+    <barcode>5055148400569</barcode>
+    <title>Vitamine E 400IE natuurlijk - 180 vegetarische capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>64.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-e-400ie-natuurlijk-180-vegetarische-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-905193</sku>
+    <barcode>5055148411404</barcode>
+    <title>Vitamine K2 90mcg - 60 capsules</title>
+    <vendor>Lamberts</vendor>
+    <price>27.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitamine-k2-90mcg-60-capsules</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-946826</sku>
+    <barcode>5055148413477</barcode>
+    <title>Vitex agnus castus - 60 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>29.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-vitex-agnus-castus-60-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708874</sku>
+    <barcode>5055148402815</barcode>
+    <title>Zincatest - 100 milliliter</title>
+    <vendor>Lamberts</vendor>
+    <price>17.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-zincatest-100-milliliter</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708873</sku>
+    <barcode>5055148403799</barcode>
+    <title>Zink (zinc) plus - 100 zuigtabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-zink-zinc-plus-100-zuigtabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-708871</sku>
+    <barcode>5055148400163</barcode>
+    <title>Zink citraat 15mg - 90 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>12.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-zink-citraat-15mg-90-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-795152</sku>
+    <barcode>5055148404000</barcode>
+    <title>Zink citraat 15mg - 180 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>20.95</price>
+    <available>true</available>
+    <quantity>2</quantity>
+    <handle>lamberts-zink-citraat-15mg-180-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>beperkte voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
+    <sku>HP-819582</sku>
+    <barcode>5055148410032</barcode>
+    <title>Zink citraat 25mg - 120 tabletten</title>
+    <vendor>Lamberts</vendor>
+    <price>19.95</price>
+    <available>true</available>
+    <quantity>20</quantity>
+    <handle>lamberts-zink-citraat-25mg-120-tabletten</handle>
+    <tags>vat-low</tags>
+    <beschikbaarheid>ruim voldoende voorraad</beschikbaarheid>
+    <soort/>
+  </product>
+  <product>
     <sku>HP-916885</sku>
     <barcode>8720892089892</barcode>
-    <title>Ashwagandha - 60 Capsules</title>
+    <title>Ashwagandha - 60 capsules</title>
     <vendor>Nutribites</vendor>
     <price>20.00</price>
     <available>true</available>
@@ -2356,7 +4969,7 @@
   <product>
     <sku>HP-916884</sku>
     <barcode>8720892089922</barcode>
-    <title>Calcium+ - 60 Tabletten</title>
+    <title>Calcium+ - 60 tabletten</title>
     <vendor>Nutribites</vendor>
     <price>22.95</price>
     <available>true</available>
@@ -2395,7 +5008,7 @@
   <product>
     <sku>HP-916897</sku>
     <barcode>8721082492218</barcode>
-    <title>Groene thee - 60 Capsules</title>
+    <title>Groene thee - 60 capsules</title>
     <vendor>Nutribites</vendor>
     <price>18.00</price>
     <available>true</available>
@@ -2408,7 +5021,7 @@
   <product>
     <sku>HP-916889</sku>
     <barcode>8720892089823</barcode>
-    <title>Kurkuma C3 - 30 Capsules</title>
+    <title>Kurkuma C3 - 30 capsules</title>
     <vendor>Nutribites</vendor>
     <price>22.00</price>
     <available>false</available>
@@ -2421,7 +5034,7 @@
   <product>
     <sku>HP-916899</sku>
     <barcode>8721082492195</barcode>
-    <title>Multivitamine overgang - 60 Vegetarische capsules</title>
+    <title>Multivitamine overgang - 60 vegetarische capsules</title>
     <vendor>Nutribites</vendor>
     <price>28.00</price>
     <available>false</available>
@@ -2434,7 +5047,7 @@
   <product>
     <sku>HP-916902</sku>
     <barcode>8721082492164</barcode>
-    <title>Multivitamine zwanger - 60 Vegetarische capsules</title>
+    <title>Multivitamine zwanger - 60 vegetarische capsules</title>
     <vendor>Nutribites</vendor>
     <price>28.00</price>
     <available>false</available>
@@ -2447,7 +5060,7 @@
   <product>
     <sku>HP-916893</sku>
     <barcode>8720892089830</barcode>
-    <title>Relax formule - 60 Vegetarische capsules</title>
+    <title>Relax formule - 60 vegetarische capsules</title>
     <vendor>Nutribites</vendor>
     <price>22.00</price>
     <available>false</available>
@@ -2460,7 +5073,7 @@
   <product>
     <sku>HP-916883</sku>
     <barcode>8720892283917</barcode>
-    <title>Vitamine B-complex - 60 Capsules</title>
+    <title>Vitamine B-complex - 60 capsules</title>
     <vendor>Nutribites</vendor>
     <price>24.00</price>
     <available>true</available>
@@ -2499,7 +5112,7 @@
   <product>
     <sku>HP-916882</sku>
     <barcode>8720892089984</barcode>
-    <title>Zink methionine - 60 Capsules</title>
+    <title>Zink methionine - 60 capsules</title>
     <vendor>Nutribites</vendor>
     <price>14.00</price>
     <available>true</available>
